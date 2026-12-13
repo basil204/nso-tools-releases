@@ -1,0 +1,10 @@
+accounts.txt
+proxies.txt
+map_routes_cache.txt
+*.pdb
+*.new
+**/ProxySS/config.json
+**/ProxySS/temp_login_data.db
+**/ProxySS/clusters_cache.json
+_src_tmp/
+_proxy_src/

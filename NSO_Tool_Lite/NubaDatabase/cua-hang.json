@@ -1,0 +1,4669 @@
+[
+  {
+    "id": 2,
+    "slug": "vu-khi-2",
+    "name": "Vũ khí Cửa hàng · #2",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/vu-khi-2/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Kanata",
+      "NPC chủ",
+      "Kanata",
+      "Số món",
+      "48"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Bạch Hạc Kiếm",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đả Lôi Kiếm",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trấn Ma Kiếm",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sinh Tử Kiếm",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Mộ Danh Kiếm",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Nanh Dao",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Xà Nhãn Dao",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hộ Công Dao",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Vô Ảnh Dao",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phượng Hoàng Dao",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trãm Mã Đao",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trãm Hổ Đao",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Khổng Đao",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nộ Thiên Đao",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Long Đao",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phàm Ý Tiêu",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ưng nhãn Tiêu",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Mạc Sầu Tiêu",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Triệt Tà Tiêu",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhất Dương Tiêu",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Minh Nguyệt Cung",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đằng Vân Cung",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phụng Tiễn Cung",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trác Tâm Cung",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thiên Ý Cung",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phong Ý Quạt",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Vũ Đan Quạt",
+          "Trang bị",
+          "15.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phong Linh Quạt",
+          "Trang bị",
+          "45.000",
+          "—",
+          "—"
+        ],
+        [
+          "Vấn Thiên Quạt",
+          "Trang bị",
+          "135.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phong Vũ Lôi Quạt",
+          "Trang bị",
+          "405.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ly Hỏa kiếm",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thái dương tiêu",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Long khảm Dao",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đoạt tâm cung",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Chấn thiên Đao",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Âm phong quạt",
+          "Trang bị",
+          "1.200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thiên hỏa kiếm",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hỏa phong tiêu",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thủy chấn dao",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Băng thần cung",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đồ thần đao",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Âm dương quạt",
+          "Trang bị",
+          "2.600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Ẩm Kiếm",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thiêu Thủy Tiêu",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ],
+        [
+          "Lệ Hàn Dao",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đại Hàn Cung",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ],
+        [
+          "Diệt Ma Đao",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ],
+        [
+          "Linh Phong Quạt",
+          "Trang bị",
+          "5.400.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 6,
+    "slug": "duoc-pham-6",
+    "name": "Dược phẩm Cửa hàng · #6",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/duoc-pham-6/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Kiriko",
+      "NPC chủ",
+      "Kiriko",
+      "Số món",
+      "12"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Bình HP cực tiểu",
+          "Vật phẩm",
+          "100",
+          "—",
+          "—"
+        ],
+        [
+          "Bình HP tiểu",
+          "Vật phẩm",
+          "300",
+          "—",
+          "—"
+        ],
+        [
+          "Bình HP vừa",
+          "Vật phẩm",
+          "500",
+          "—",
+          "—"
+        ],
+        [
+          "Bình HP lớn",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bình HP cực lớn",
+          "Vật phẩm",
+          "1.500",
+          "—",
+          "—"
+        ],
+        [
+          "Bình HP Cao Cấp",
+          "Vật phẩm",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP cực tiểu",
+          "Vật phẩm",
+          "100",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP tiểu",
+          "Vật phẩm",
+          "300",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP vừa",
+          "Vật phẩm",
+          "500",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP lớn",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP cực lớn",
+          "Vật phẩm",
+          "1.500",
+          "—",
+          "—"
+        ],
+        [
+          "Bình MP Cao Cấp",
+          "Vật phẩm",
+          "5.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 7,
+    "slug": "duoc-pham-khoa-7",
+    "name": "Dược phẩm khóa Cửa hàng · #7",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/duoc-pham-khoa-7/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Kiriko",
+      "NPC chủ",
+      "Kiriko",
+      "Số món",
+      "12"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Bình HP cực tiểu",
+          "Vật phẩm",
+          "—",
+          "—",
+          "100"
+        ],
+        [
+          "Bình HP tiểu",
+          "Vật phẩm",
+          "—",
+          "—",
+          "300"
+        ],
+        [
+          "Bình HP vừa",
+          "Vật phẩm",
+          "—",
+          "—",
+          "500"
+        ],
+        [
+          "Bình HP lớn",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.000"
+        ],
+        [
+          "Bình HP cực lớn",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.500"
+        ],
+        [
+          "Bình HP Cao Cấp",
+          "Vật phẩm",
+          "—",
+          "—",
+          "5.000"
+        ],
+        [
+          "Bình MP cực tiểu",
+          "Vật phẩm",
+          "—",
+          "—",
+          "100"
+        ],
+        [
+          "Bình MP tiểu",
+          "Vật phẩm",
+          "—",
+          "—",
+          "300"
+        ],
+        [
+          "Bình MP vừa",
+          "Vật phẩm",
+          "—",
+          "—",
+          "500"
+        ],
+        [
+          "Bình MP lớn",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.000"
+        ],
+        [
+          "Bình MP cực lớn",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.500"
+        ],
+        [
+          "Bình MP Cao Cấp",
+          "Vật phẩm",
+          "—",
+          "—",
+          "5.000"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 8,
+    "slug": "thuc-an-8",
+    "name": "Thức ăn Cửa hàng · #8",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/thuc-an-8/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Tabemono",
+      "NPC chủ",
+      "Tabemono",
+      "Số món",
+      "17"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Cơm nắm",
+          "Vật phẩm",
+          "200",
+          "—",
+          "—"
+        ],
+        [
+          "Tempura",
+          "Vật phẩm",
+          "450",
+          "—",
+          "—"
+        ],
+        [
+          "Katsudon",
+          "Vật phẩm",
+          "800",
+          "—",
+          "—"
+        ],
+        [
+          "Sashimi",
+          "Vật phẩm",
+          "1.500",
+          "—",
+          "—"
+        ],
+        [
+          "Gà quay",
+          "Vật phẩm",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Bách biến lệnh",
+          "Vật phẩm",
+          "500",
+          "—",
+          "—"
+        ],
+        [
+          "Khả di lệnh",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Đùi heo sữa",
+          "Vật phẩm",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Mảnh Quần Jirai",
+          "Vật phẩm",
+          "50.000",
+          "—",
+          "—"
+        ],
+        [
+          "Mảnh Quần Jumito",
+          "Vật phẩm",
+          "50.000",
+          "—",
+          "—"
+        ],
+        [
+          "Linh Lang Thảo",
+          "Vật phẩm",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Xăng A95",
+          "Vật phẩm",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thiên biến lệnh",
+          "Vật phẩm",
+          "9.000",
+          "—",
+          "—"
+        ],
+        [
+          "Vạn Ngư Câu",
+          "Vật phẩm",
+          "50.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dế Cơm",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thí Luyện Thiếp",
+          "Vật phẩm",
+          "—",
+          "10",
+          "—"
+        ],
+        [
+          "Vĩ Thú Lệnh",
+          "Vật phẩm",
+          "80.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 9,
+    "slug": "thuc-an-khoa-9",
+    "name": "Thức ăn khóa Cửa hàng · #9",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/thuc-an-khoa-9/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Tabemono",
+      "NPC chủ",
+      "Tabemono",
+      "Số món",
+      "10"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Cơm nắm",
+          "Vật phẩm",
+          "—",
+          "—",
+          "200"
+        ],
+        [
+          "Tempura",
+          "Vật phẩm",
+          "—",
+          "—",
+          "450"
+        ],
+        [
+          "Katsudon",
+          "Vật phẩm",
+          "—",
+          "—",
+          "800"
+        ],
+        [
+          "Sashimi",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.500"
+        ],
+        [
+          "Gà quay",
+          "Vật phẩm",
+          "—",
+          "—",
+          "2.500"
+        ],
+        [
+          "Bách biến lệnh",
+          "Vật phẩm",
+          "—",
+          "—",
+          "500"
+        ],
+        [
+          "Khả di lệnh",
+          "Vật phẩm",
+          "—",
+          "—",
+          "1.000"
+        ],
+        [
+          "Đùi heo sữa",
+          "Vật phẩm",
+          "—",
+          "—",
+          "5.000"
+        ],
+        [
+          "Mảnh Quần Jirai",
+          "Vật phẩm",
+          "—",
+          "—",
+          "200.000"
+        ],
+        [
+          "Mảnh Quần Jumito",
+          "Vật phẩm",
+          "—",
+          "—",
+          "200.000"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 14,
+    "slug": "cua-hang-goosho-14",
+    "name": "Cửa hàng (Goosho) Cửa hàng · #14",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/cua-hang-goosho-14/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Goosho",
+      "NPC chủ",
+      "Goosho",
+      "Số món",
+      "61"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Túi vải cấp 1",
+          "Vật phẩm",
+          "—",
+          "8",
+          "—"
+        ],
+        [
+          "Túi vải cấp 2",
+          "Vật phẩm",
+          "—",
+          "20",
+          "—"
+        ],
+        [
+          "Túi vải cấp 3",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Túi vải cấp 4",
+          "Vật phẩm",
+          "—",
+          "1.000",
+          "—"
+        ],
+        [
+          "Giấy phép tẩy kỹ năng",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Giấy phép tẩy tiềm năng",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Vô hạn bách biến lệnh",
+          "Vật phẩm",
+          "—",
+          "10",
+          "—"
+        ],
+        [
+          "Vô hạn khả di lệnh",
+          "Vật phẩm",
+          "—",
+          "15",
+          "—"
+        ],
+        [
+          "Túi vải cấp 5",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Sashimi cao cấp",
+          "Vật phẩm",
+          "—",
+          "20",
+          "—"
+        ],
+        [
+          "Gà quay cao cấp",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Đùi heo sữa cao cấp",
+          "Vật phẩm",
+          "—",
+          "40",
+          "—"
+        ],
+        [
+          "Hoàn cốt chi chú sơ cấp",
+          "Vật phẩm",
+          "—",
+          "5",
+          "—"
+        ],
+        [
+          "Hoàn cốt chi chú trung cấp",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Hoàn cốt chi chú cao cấp",
+          "Vật phẩm",
+          "—",
+          "70",
+          "—"
+        ],
+        [
+          "Hoàn lương chi thảo",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Dơi đen",
+          "Trang bị",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Tà thú lệnh",
+          "Vật phẩm",
+          "—",
+          "5",
+          "—"
+        ],
+        [
+          "Hoán chuyển sơ cấp",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Hoán chuyển trung cấp",
+          "Vật phẩm",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Hoán chuyển cao cấp",
+          "Vật phẩm",
+          "—",
+          "500",
+          "—"
+        ],
+        [
+          "Vạn biến lệnh",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Lệnh bài hang động",
+          "Vật phẩm",
+          "—",
+          "10",
+          "—"
+        ],
+        [
+          "Bảo hiểm sơ cấp",
+          "Vật phẩm",
+          "—",
+          "10",
+          "—"
+        ],
+        [
+          "Bảo hiểm trung cấp",
+          "Vật phẩm",
+          "—",
+          "45",
+          "—"
+        ],
+        [
+          "Bảo hiểm cao cấp",
+          "Vật phẩm",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Bảo hiểm như ý",
+          "Vật phẩm",
+          "—",
+          "350",
+          "—"
+        ],
+        [
+          "Phiếu may mắn",
+          "Vật phẩm",
+          "—",
+          "5",
+          "—"
+        ],
+        [
+          "Cổ lệnh",
+          "Vật phẩm",
+          "—",
+          "100",
+          "—"
+        ],
+        [
+          "Thiên biến lệnh",
+          "Vật phẩm",
+          "—",
+          "5",
+          "—"
+        ],
+        [
+          "Khai nhãn phù",
+          "Vật phẩm",
+          "—",
+          "10",
+          "—"
+        ],
+        [
+          "Thiên nhãn phù",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Lệnh bài hoàn thành",
+          "Vật phẩm",
+          "—",
+          "100",
+          "—"
+        ],
+        [
+          "Danh vọng phù",
+          "Vật phẩm",
+          "—",
+          "5",
+          "—"
+        ],
+        [
+          "Mảnh Áo Jirai",
+          "Vật phẩm",
+          "—",
+          "2",
+          "—"
+        ],
+        [
+          "Mảnh Áo Jumito",
+          "Vật phẩm",
+          "—",
+          "2",
+          "—"
+        ],
+        [
+          "Giấy thông hành",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Thẻ đổi tên",
+          "Vật phẩm",
+          "—",
+          "10.000",
+          "—"
+        ],
+        [
+          "Truyền thuyết lệnh",
+          "Vật phẩm",
+          "—",
+          "20",
+          "—"
+        ],
+        [
+          "Tiến hoá thảo",
+          "Vật phẩm",
+          "—",
+          "1.000",
+          "—"
+        ],
+        [
+          "Tiến Hóa Đan",
+          "Vật phẩm",
+          "—",
+          "1.000",
+          "—"
+        ],
+        [
+          "Thiên Nguyệt Chi Nữ",
+          "Trang bị",
+          "—",
+          "1.000",
+          "—"
+        ],
+        [
+          "Nhật Tử Lam Phong",
+          "Trang bị",
+          "—",
+          "1.000",
+          "—"
+        ],
+        [
+          "Phục sinh phù",
+          "Vật phẩm",
+          "1.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Nenshi",
+          "Vật phẩm",
+          "—",
+          "30",
+          "—"
+        ],
+        [
+          "Phân thân lệnh",
+          "Vật phẩm",
+          "1.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Túi vải cấp 6",
+          "Vật phẩm",
+          "100.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Vé câu cá",
+          "Vật phẩm",
+          "—",
+          "500",
+          "—"
+        ],
+        [
+          "Cần câu Vip",
+          "Vật phẩm",
+          "—",
+          "3.000",
+          "—"
+        ],
+        [
+          "Giun Đất",
+          "Vật phẩm",
+          "80.000",
+          "—",
+          "—"
+        ],
+        [
+          "Khai thú lệnh",
+          "Vật phẩm",
+          "50.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Gậy Mặt Trăng",
+          "Trang bị",
+          "—",
+          "300",
+          "—"
+        ],
+        [
+          "Gậy Trái tim",
+          "Trang bị",
+          "—",
+          "300",
+          "—"
+        ],
+        [
+          "Hajiro",
+          "Trang bị",
+          "—",
+          "500",
+          "—"
+        ],
+        [
+          "Shiraiji",
+          "Trang bị",
+          "—",
+          "500",
+          "—"
+        ],
+        [
+          "Linh Bảo",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Rương vũ khí Thời Trang",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Kim Bảo",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Linh bảo khí",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Rương Trang Bị 10x HP",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ],
+        [
+          "Rương Trang Bị 10x MP Nữ",
+          "Vật phẩm",
+          "—",
+          "5.000",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 15,
+    "slug": "quay-sach-15",
+    "name": "Quầy sách Cửa hàng · #15",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/quay-sach-15/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Goosho",
+      "NPC chủ",
+      "Goosho",
+      "Số món",
+      "54"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Sách võ công Hiyoko",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Amagedon",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Jizokuzan",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kakyuu",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công X Zangeki",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Raikou",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hihebun",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Shuurai",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Choukouhirenzo",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Otama",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Itotama",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kasoushuriken",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Taiyoutama",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Bikoushuriken",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hoshitama",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hinotama",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hijoukai",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Choukou shuriken",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Yokobatan",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Akaiame",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Mizuibatan",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Aoiame",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Uzubatan",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hibikou",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kogoeru",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Jotente",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Choukoukogo",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Uzusa",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Washihitomi",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kinkinsa",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Sogekihei",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Nikinkinsa",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Joutenhitomi",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kogosa",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kyshouma",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Chousoukinkinsa",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Enchokuto",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Konoitoame",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Maroyakato",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Magumandari",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Chousouto",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Aisubaagu",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hayateto",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Zenpanteki",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Raikouto",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Ouchia",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Suishou",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Oouchia",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Kusenmono",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Bakkuuchiha",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Hayatemi",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Bousouhayate",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Toruneedo",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ],
+        [
+          "Sách võ công Tatsumaki",
+          "Vật phẩm",
+          "1.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 16,
+    "slug": "lien-day-chuyen-16",
+    "name": "Liên (Dây chuyền) Cửa hàng · #16",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/lien-day-chuyen-16/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Ameji",
+      "NPC chủ",
+      "Ameji",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Dây Chuyền Bạc",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch Kim",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Vàng",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Lục Bảo",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hồng Bảo",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạc",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch Kim",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Vàng",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Lục Bảo",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hồng Bảo",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạc",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch Kim",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Vàng",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Lục Bảo",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hồng Bảo",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Huyền Kỹ",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Huyền Kỹ",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Huyền Kỹ",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch ngân",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch ngân",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Bạch ngân",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hắc Tử",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hắc Tử",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Chuyền Hắc Tử",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 17,
+    "slug": "nhan-17",
+    "name": "Nhẫn Cửa hàng · #17",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/nhan-17/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Ameji",
+      "NPC chủ",
+      "Ameji",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Nhẫn Bạc",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Mắt Mèo",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Thạch Lam",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Opal",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Kim cương",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Bạc",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Mắt Mèo",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Thạch Lam",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Opal",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Kim cương",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Bạc",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Mắt Mèo",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Thạch Lam",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Opal",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Kim cương",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Huyền Kỹ",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Huyền Kỹ",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Huyền Kỹ",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Bạch ngân",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Bạch ngân",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Bạch ngân",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Hắc Tử",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Hắc Tử",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn Hắc Tử",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 18,
+    "slug": "ngoc-boi-18",
+    "name": "Ngọc bội Cửa hàng · #18",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/ngoc-boi-18/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Ameji",
+      "NPC chủ",
+      "Ameji",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Cẩm Thạch Bội",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phỉ Thúy Bội",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch Ngọc Bội",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngọc Bội Hổ Phách",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thạch Anh Bội",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Cẩm Thạch Bội",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phỉ Thúy Bội",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch Ngọc Bội",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngọc Bội Hổ Phách",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thạch Anh Bội",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Cẩm Thạch Bội",
+          "Trang bị",
+          "4.000",
+          "—",
+          "—"
+        ],
+        [
+          "Phỉ Thúy Bội",
+          "Trang bị",
+          "8.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch Ngọc Bội",
+          "Trang bị",
+          "16.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngọc Bội Hổ Phách",
+          "Trang bị",
+          "32.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thạch Anh Bội",
+          "Trang bị",
+          "64.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Kỹ Bội",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Kỹ Bội",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Kỹ Bội",
+          "Trang bị",
+          "96.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Bội",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Bội",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Bội",
+          "Trang bị",
+          "160.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Bội",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Bội",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Bội",
+          "Trang bị",
+          "800.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 19,
+    "slug": "phu-bua-19",
+    "name": "Phù (Bùa) Cửa hàng · #19",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/phu-bua-19/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Ameji",
+      "NPC chủ",
+      "Ameji",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Bùa Hộ Thân",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Kháng Ma",
+          "Trang bị",
+          "7.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Phúc Mệnh",
+          "Trang bị",
+          "14.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Thánh Ý",
+          "Trang bị",
+          "28.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Vạn Phước",
+          "Trang bị",
+          "56.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Hộ Thân",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Kháng Ma",
+          "Trang bị",
+          "7.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Phúc Mệnh",
+          "Trang bị",
+          "14.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Thánh Ý",
+          "Trang bị",
+          "28.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Vạn Phước",
+          "Trang bị",
+          "56.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Hộ Thân",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Kháng Ma",
+          "Trang bị",
+          "7.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Phúc Mệnh",
+          "Trang bị",
+          "14.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Thánh Ý",
+          "Trang bị",
+          "28.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Vạn Phước",
+          "Trang bị",
+          "56.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Huyền Kỹ",
+          "Trang bị",
+          "84.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Huyền Kỹ",
+          "Trang bị",
+          "84.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Huyền Kỹ",
+          "Trang bị",
+          "84.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Bạch ngân",
+          "Trang bị",
+          "140.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Bạch ngân",
+          "Trang bị",
+          "140.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Bạch ngân",
+          "Trang bị",
+          "140.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Hắc Tử",
+          "Trang bị",
+          "700.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Hắc Tử",
+          "Trang bị",
+          "700.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bùa Hắc Tử",
+          "Trang bị",
+          "700.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 20,
+    "slug": "non-nam-20",
+    "name": "Nón nam Cửa hàng · #20",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/non-nam-20/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Dây Thanh Tuyến",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Huyết Tuyến",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Kim Tuyến",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Hoắc Tuyến",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Bội Tuyến",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Thanh Tuyến",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Huyết Tuyến",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Kim Tuyến",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Hoắc Tuyến",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Bội Tuyến",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Thanh Tuyến",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Huyết Tuyến",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Kim Tuyến",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Dây Hoắc Tuyến",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Bội Tuyến",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Tuyến",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Tuyến",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Tuyến",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Tuyến",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Tuyến",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Tuyến",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Tuyến",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Tuyến",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Tuyến",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 21,
+    "slug": "non-nu-21",
+    "name": "Nón nữ Cửa hàng · #21",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/non-nu-21/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Thanh Ngọc Trâm",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Hồng Bảo Trâm",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Lân Trâm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bích Hoa Trâm",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Hoa Trâm",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Ngọc Trâm",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Hồng Bảo Trâm",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Lân Trâm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bích Hoa Trâm",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Hoa Trâm",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Ngọc Trâm",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Hồng Bảo Trâm",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Lân Trâm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bích Hoa Trâm",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Ngân Hoa Trâm",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Trâm",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Trâm",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Trâm",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Trâm",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Trâm",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Trâm",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Trâm",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Trâm",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Trâm",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 22,
+    "slug": "ao-nam-22",
+    "name": "Áo nam Cửa hàng · #22",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/ao-nam-22/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 23,
+    "slug": "ao-nu-23",
+    "name": "Áo nữ Cửa hàng · #23",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/ao-nu-23/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Áo Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Y",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Y",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thượng Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thượng Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thượng Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 24,
+    "slug": "gang-nam-24",
+    "name": "Găng nam Cửa hàng · #24",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/gang-nam-24/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 25,
+    "slug": "gang-nu-25",
+    "name": "Găng nữ Cửa hàng · #25",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/gang-nu-25/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Thanh Mã Thủ",
+          "Trang bị",
+          "2.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyết Hổ Thủ",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Long Thủ",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Thiết Thủ",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Triền Thủ",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Thủ",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Thủ",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Thủ",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 26,
+    "slug": "quan-nam-26",
+    "name": "Quần nam Cửa hàng · #26",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/quan-nam-26/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 27,
+    "slug": "quan-nu-27",
+    "name": "Quần nữ Cửa hàng · #27",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/quan-nu-27/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Thố",
+          "Trang bị",
+          "3.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Vải Bông",
+          "Trang bị",
+          "6.000",
+          "—",
+          "—"
+        ],
+        [
+          "Quần Tơ Tằm",
+          "Trang bị",
+          "12.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp",
+          "Trang bị",
+          "24.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp",
+          "Trang bị",
+          "48.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Hạ Giáp",
+          "Trang bị",
+          "72.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Hạ Giáp",
+          "Trang bị",
+          "120.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Hạ Giáp",
+          "Trang bị",
+          "600.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 28,
+    "slug": "giay-nam-28",
+    "name": "Giày nam Cửa hàng · #28",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/giay-nam-28/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "5.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 29,
+    "slug": "giay-nu-29",
+    "name": "Giày nữ Cửa hàng · #29",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/giay-nu-29/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Furoya",
+      "NPC chủ",
+      "Furoya",
+      "Số món",
+      "24"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Bố",
+          "Trang bị",
+          "2.500",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thô Ma",
+          "Trang bị",
+          "5.000",
+          "—",
+          "—"
+        ],
+        [
+          "Giày Thiên Tằm",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hoắc Giáp Ngoa",
+          "Trang bị",
+          "20.000",
+          "—",
+          "—"
+        ],
+        [
+          "Kim Giáp Ngoa",
+          "Trang bị",
+          "40.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Huyền Thiết Ngoa",
+          "Trang bị",
+          "60.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Bạch ngân Ngoa",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Hắc Tử Ngoa",
+          "Trang bị",
+          "500.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 32,
+    "slug": "thoi-trang-32",
+    "name": "Thời trang Cửa hàng · #32",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/thoi-trang-32/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Goosho",
+      "NPC chủ",
+      "Goosho",
+      "Số món",
+      "19"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Mặt nạ Sasuke",
+          "Trang bị",
+          "—",
+          "55",
+          "—"
+        ],
+        [
+          "Mặt nạ Muramasa",
+          "Trang bị",
+          "—",
+          "55",
+          "—"
+        ],
+        [
+          "Mặt nạ sát thủ",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mặt nạ trinh sát",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mặt nạ Koumou",
+          "Trang bị",
+          "—",
+          "200",
+          "—"
+        ],
+        [
+          "Mặt nạ Ryokuhatsu",
+          "Trang bị",
+          "—",
+          "200",
+          "—"
+        ],
+        [
+          "Mặt nạ fasshon",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mặt nạ kinmou",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mũ noel",
+          "Trang bị",
+          "—",
+          "200",
+          "—"
+        ],
+        [
+          "Mũ noel",
+          "Trang bị",
+          "—",
+          "200",
+          "—"
+        ],
+        [
+          "Mũ thời trang",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mũ thời trang",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mặt nạ Broly",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mặt nạ Buruma",
+          "Trang bị",
+          "—",
+          "250",
+          "—"
+        ],
+        [
+          "Mũ Hắc Tử",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mũ Hắc Tử",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mặt nạ Jiraiya",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mặt nạ Konan",
+          "Trang bị",
+          "—",
+          "150",
+          "—"
+        ],
+        [
+          "Mặt nạ Thánh Gióng",
+          "Trang bị",
+          "—",
+          "400",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  },
+  {
+    "id": 34,
+    "slug": "gia-toc-34",
+    "name": "Gia tộc Cửa hàng · #34",
+    "url": "https://nubagame.com/thu-vien-nso/cua-hang/gia-toc-34/",
+    "badges": [
+      "Cửa hàng",
+      "NPC: Goosho",
+      "NPC chủ",
+      "Goosho",
+      "Số món",
+      "9"
+    ],
+    "description": [],
+    "tables": [
+      [
+        [
+          "Vật phẩm",
+          "Phân loại",
+          "Xu",
+          "Vàng",
+          "Yên"
+        ],
+        [
+          "Nhẫn thuật gia tộc cấp 1",
+          "Trang bị",
+          "10.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn thuật gia tộc cấp 2",
+          "Trang bị",
+          "50.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn thuật gia tộc cấp 3",
+          "Trang bị",
+          "100.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn thuật gia tộc cấp 4",
+          "Trang bị",
+          "200.000",
+          "—",
+          "—"
+        ],
+        [
+          "Nhẫn thuật gia tộc cấp 5",
+          "Trang bị",
+          "300.000",
+          "—",
+          "—"
+        ],
+        [
+          "Lệnh bài gia tộc",
+          "Vật phẩm",
+          "500.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trứng Dị Long",
+          "Vật phẩm",
+          "80.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Trứng Hải Mã",
+          "Vật phẩm",
+          "80.000.000",
+          "—",
+          "—"
+        ],
+        [
+          "Triệu Hồi Thú Thần",
+          "Vật phẩm",
+          "290.000",
+          "—",
+          "—"
+        ]
+      ]
+    ],
+    "related": {}
+  }
+]

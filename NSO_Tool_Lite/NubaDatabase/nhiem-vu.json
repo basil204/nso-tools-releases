@@ -1,0 +1,896 @@
+[
+  {
+    "id": 0,
+    "slug": "nhiem-vu-chao-lang-0",
+    "name": "Nhiệm vụ chào làng Nhiệm vụ · #0",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nhiem-vu-chao-lang-0/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 1,
+    "slug": "nv-kien-thuc-1",
+    "name": "NV kiến thức Nhiệm vụ · #1",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-kien-thuc-1/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 2,
+    "slug": "nv-lan-dau-dung-kiem-2",
+    "name": "NV Lần đầu dùng kiếm Nhiệm vụ · #2",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-lan-dau-dung-kiem-2/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 0,
+          "name": "Bù nhìn",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "nv-diet-sen-tru-coc-3",
+    "name": "NV Diệt sên trừ cóc Nhiệm vụ · #3",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-diet-sen-tru-coc-3/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 1,
+          "name": "Ốc sên",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 2,
+          "name": "Cóc xanh",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "nv-vat-lieu-tao-giap-4",
+    "name": "NV Vật liệu tạo giáp Nhiệm vụ · #4",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-vat-lieu-tao-giap-4/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.5+",
+      "Cấp yêu cầu",
+      "5"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 209,
+          "name": "Lông nhím",
+          "info": "Thu thập"
+        },
+        {
+          "id": 210,
+          "name": "Da thỏ",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "nv-hai-thuoc-cuu-nguoi-5",
+    "name": "NV Hái thuốc cứu người Nhiệm vụ · #5",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-hai-thuoc-cuu-nguoi-5/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.6+",
+      "Cấp yêu cầu",
+      "6"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 211,
+          "name": "Bông thảo dược",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "slug": "nv-kham-pha-xa-lang-6",
+    "name": "NV Khám phá xa làng Nhiệm vụ · #6",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-kham-pha-xa-lang-6/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.7+",
+      "Cấp yêu cầu",
+      "7"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 7,
+    "slug": "nv-bai-hoc-vao-truong-7",
+    "name": "NV Bài học vào trường Nhiệm vụ · #7",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-bai-hoc-vao-truong-7/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.8+",
+      "Cấp yêu cầu",
+      "8"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 8,
+    "slug": "nv-tim-hieu-3-truong-8",
+    "name": "NV tìm hiểu 3 trường Nhiệm vụ · #8",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-tim-hieu-3-truong-8/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.9+",
+      "Cấp yêu cầu",
+      "9"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 9,
+    "slug": "nv-gia-tang-suc-manh-9",
+    "name": "NV Gia tăng sức mạnh Nhiệm vụ · #9",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-gia-tang-suc-manh-9/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 10,
+    "slug": "nv-bai-hoc-dau-tien-10",
+    "name": "NV bài học đầu tiên Nhiệm vụ · #10",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-bai-hoc-dau-tien-10/",
+    "badges": [
+      "Nhiệm vụ"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 5,
+          "name": "Rùa vàng",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 6,
+          "name": "Nhện đốm",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 7,
+          "name": "Quỷ 1 mắt",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "slug": "nv-ban-huu-tam-giao-11",
+    "name": "NV Bạn hữu tâm giao Nhiệm vụ · #11",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-ban-huu-tam-giao-11/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.11+",
+      "Cấp yêu cầu",
+      "11"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 12,
+    "slug": "nv-nang-cap-trang-bi-12",
+    "name": "NV nâng cấp trang bị Nhiệm vụ · #12",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-nang-cap-trang-bi-12/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.12+",
+      "Cấp yêu cầu",
+      "12"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 13,
+    "slug": "nv-thach-dau-13",
+    "name": "NV Thách đấu Nhiệm vụ · #13",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thach-dau-13/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.14+",
+      "Cấp yêu cầu",
+      "14"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 14,
+    "slug": "nv-thu-thap-nguyen-lieu-14",
+    "name": "NV Thu thập nguyên liệu Nhiệm vụ · #14",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thap-nguyen-lieu-14/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.16+",
+      "Cấp yêu cầu",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 212,
+          "name": "Khoáng thạch",
+          "info": "Thu thập"
+        },
+        {
+          "id": 213,
+          "name": "Vỏ Ốc Đá",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "slug": "nv-truyen-tai-tin-tuc-15",
+    "name": "NV Truyền tải tin tức Nhiệm vụ · #15",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-truyen-tai-tin-tuc-15/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.19+",
+      "Cấp yêu cầu",
+      "19"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 16,
+    "slug": "nv-ren-luyen-the-luc-16",
+    "name": "NV Rèn luyện thể lực Nhiệm vụ · #16",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-ren-luyen-the-luc-16/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.22+",
+      "Cấp yêu cầu",
+      "22"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 23,
+          "name": "Bò cạp đá",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 24,
+          "name": "Rắn lục",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "slug": "nv-dua-jaian-tro-ve-17",
+    "name": "NV Đưa Jaian trở về Nhiệm vụ · #17",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-dua-jaian-tro-ve-17/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.25+",
+      "Cấp yêu cầu",
+      "25"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 18,
+    "slug": "nv-tim-nguyen-lieu-lam-thuoc-18",
+    "name": "NV Tìm nguyên liệu làm thuốc Nhiệm vụ · #18",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-tim-nguyen-lieu-lam-thuoc-18/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.26+",
+      "Cấp yêu cầu",
+      "26"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 216,
+          "name": "Nhị hầu tửu",
+          "info": "Thu thập"
+        },
+        {
+          "id": 217,
+          "name": "Xác Châu Chấu",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "slug": "nv-lay-nuoc-hang-sau-19",
+    "name": "NV Lấy nước hang sâu Nhiệm vụ · #19",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-lay-nuoc-hang-sau-19/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.27+",
+      "Cấp yêu cầu",
+      "27"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 20,
+    "slug": "nv-tim-lai-cay-riu-20",
+    "name": "NV Tìm lại cây rìu Nhiệm vụ · #20",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-tim-lai-cay-riu-20/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.29+",
+      "Cấp yêu cầu",
+      "29"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 221,
+          "name": "Rìu Bạc",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "slug": "nv-vuot-qua-thu-thach-21",
+    "name": "NV Vượt qua thử thách Nhiệm vụ · #21",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-vuot-qua-thu-thach-21/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.30+",
+      "Cấp yêu cầu",
+      "30"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 30,
+          "name": "Quỷ băng",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 31,
+          "name": "Quỷ hoa",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "slug": "nv-thu-thap-chia-khoa-22",
+    "name": "NV thu thập chìa khóa Nhiệm vụ · #22",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thap-chia-khoa-22/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.32+",
+      "Cấp yêu cầu",
+      "32"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 230,
+          "name": "Chìa khóa cơ quan",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "slug": "nv-truy-tim-dia-do-23",
+    "name": "NV truy tìm địa đồ Nhiệm vụ · #23",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-truy-tim-dia-do-23/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.34+",
+      "Cấp yêu cầu",
+      "34"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 232,
+          "name": "Địa đồ",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "slug": "nv-truy-tim-bao-vat-24",
+    "name": "NV truy tìm bảo vật Nhiệm vụ · #24",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-truy-tim-bao-vat-24/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.35+",
+      "Cấp yêu cầu",
+      "35"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 25,
+    "slug": "nv-ren-luyen-25",
+    "name": "NV Rèn luyện Nhiệm vụ · #25",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-ren-luyen-25/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.37+",
+      "Cấp yêu cầu",
+      "37"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 37,
+          "name": "Rết tinh",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 38,
+          "name": "Dơi vàng",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "slug": "nv-thu-thap-tinh-the-bang-26",
+    "name": "NV Thu thập tinh thể băng Nhiệm vụ · #26",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thap-tinh-the-bang-26/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.38+",
+      "Cấp yêu cầu",
+      "38"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 236,
+          "name": "Tinh thể băng",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "slug": "nv-thu-thap-xac-doi-lua-27",
+    "name": "NV thu thập xác Dơi lửa Nhiệm vụ · #27",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thap-xac-doi-lua-27/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.39+",
+      "Cấp yêu cầu",
+      "39"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 239,
+          "name": "Xác dơi lửa",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "slug": "nv-kien-tri-diet-ac-28",
+    "name": "NV kiên trì diệt ác Nhiệm vụ · #28",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-kien-tri-diet-ac-28/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.41+",
+      "Cấp yêu cầu",
+      "41"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 42,
+          "name": "Ốc ma",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 43,
+          "name": "Chuột chũi",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "slug": "nv-giet-tinh-anh-29",
+    "name": "NV Giết Tinh Anh Nhiệm vụ · #29",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-giet-tinh-anh-29/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.43+",
+      "Cấp yêu cầu",
+      "43"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 44,
+          "name": "Dù ma",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "slug": "nv-tuan-hoan-30",
+    "name": "NV tuần hoàn Nhiệm vụ · #30",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-tuan-hoan-30/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.45+",
+      "Cấp yêu cầu",
+      "45"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 31,
+    "slug": "nv-du-tru-luong-thuc-31",
+    "name": "NV Dự trữ lương thực Nhiệm vụ · #31",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-du-tru-luong-thuc-31/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.47+",
+      "Cấp yêu cầu",
+      "47"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 264,
+          "name": "Giỏ Cá hổ",
+          "info": "Thu thập"
+        },
+        {
+          "id": 265,
+          "name": "Giỏ Rắn tía",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "slug": "nv-ren-luyen-y-chi-32",
+    "name": "NV Rèn luyện ý chí Nhiệm vụ · #32",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-ren-luyen-y-chi-32/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.49+",
+      "Cấp yêu cầu",
+      "49"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 33,
+    "slug": "nv-diet-ma-33",
+    "name": "NV Diệt ma Nhiệm vụ · #33",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-diet-ma-33/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.51+",
+      "Cấp yêu cầu",
+      "51"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 51,
+          "name": "Mada",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 52,
+          "name": "Mada con",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "slug": "nv-hai-nam-34",
+    "name": "NV Hái Nấm Nhiệm vụ · #34",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-hai-nam-34/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.53+",
+      "Cấp yêu cầu",
+      "53"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 347,
+          "name": "Cây nấm",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "slug": "nv-giup-do-dan-lang-35",
+    "name": "NV Giúp đỡ dân làng Nhiệm vụ · #35",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-giup-do-dan-lang-35/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.55+",
+      "Cấp yêu cầu",
+      "55"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 36,
+    "slug": "nv-thu-thap-oan-hon-36",
+    "name": "NV Thu thập oan hồn Nhiệm vụ · #36",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thap-oan-hon-36/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.57+",
+      "Cấp yêu cầu",
+      "57"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 348,
+          "name": "Oan hồn",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "slug": "nv-thu-thach-cua-guriin-37",
+    "name": "NV Thử thách của Guriin Nhiệm vụ · #37",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-thach-cua-guriin-37/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.59+",
+      "Cấp yêu cầu",
+      "59"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 58,
+          "name": "Bọ xanh",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 59,
+          "name": "Sên",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "slug": "nv-thap-sang-ban-lang-38",
+    "name": "NV Thắp sáng bản làng Nhiệm vụ · #38",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thap-sang-ban-lang-38/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.61+",
+      "Cấp yêu cầu",
+      "61"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "vat-pham": [
+        {
+          "id": 349,
+          "name": "Lồng đèn ma",
+          "info": "Thu thập"
+        },
+        {
+          "id": 350,
+          "name": "Cánh bướm",
+          "info": "Thu thập"
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "slug": "nv-hoat-dong-hang-ngay-39",
+    "name": "NV Hoạt động hằng ngày Nhiệm vụ · #39",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-hoat-dong-hang-ngay-39/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.63+",
+      "Cấp yêu cầu",
+      "63"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 40,
+    "slug": "nv-thu-tai-may-man-40",
+    "name": "NV Thử tài may mắn Nhiệm vụ · #40",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-thu-tai-may-man-40/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.65+",
+      "Cấp yêu cầu",
+      "65"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 41,
+    "slug": "nv-chien-truong-41",
+    "name": "NV Chiến trường Nhiệm vụ · #41",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-chien-truong-41/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.67+",
+      "Cấp yêu cầu",
+      "67"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 42,
+    "slug": "nv-bat-kha-thi-42",
+    "name": "NV Bất khả thi Nhiệm vụ · #42",
+    "url": "https://nubagame.com/thu-vien-nso/nhiem-vu/nv-bat-kha-thi-42/",
+    "badges": [
+      "Nhiệm vụ",
+      "Lv.70+",
+      "Cấp yêu cầu",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "quai": [
+        {
+          "id": 129,
+          "name": "Nhất chân tộc",
+          "info": "Tiêu diệt"
+        },
+        {
+          "id": 169,
+          "name": "Thực hồn thảo",
+          "info": "Tiêu diệt"
+        }
+      ]
+    }
+  }
+]

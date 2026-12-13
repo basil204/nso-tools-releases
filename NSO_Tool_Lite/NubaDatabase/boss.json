@@ -1,0 +1,1629 @@
+[
+  {
+    "id": 114,
+    "slug": "than-tho-114",
+    "name": "Thần thố Boss · #mob_114",
+    "url": "https://nubagame.com/thu-vien-nso/boss/than-tho-114/",
+    "badges": [
+      "Boss",
+      "Lv.55",
+      "Cấp",
+      "55",
+      "HP",
+      "80.000.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 44,
+          "name": "Đỉnh Okama",
+          "info": "x:924 y:648"
+        },
+        {
+          "id": 64,
+          "name": "Hang Kugyou",
+          "info": "x:276 y:912"
+        },
+        {
+          "id": 67,
+          "name": "Núi Ontake",
+          "info": "x:540 y:864"
+        }
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "slug": "xich-phien-thien-long-115",
+    "name": "Xích phiến thiên long Boss · #mob_115",
+    "url": "https://nubagame.com/thu-vien-nso/boss/xich-phien-thien-long-115/",
+    "badges": [
+      "Boss",
+      "Lv.45",
+      "Cấp",
+      "45",
+      "HP",
+      "60.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 14,
+          "name": "Rừng Aokigahara",
+          "info": "x:1476 y:96"
+        },
+        {
+          "id": 15,
+          "name": "Vách núi Ito",
+          "info": "x:876 y:216"
+        },
+        {
+          "id": 16,
+          "name": "Thung lũng Taira",
+          "info": "x:492 y:384"
+        },
+        {
+          "id": 34,
+          "name": "Đảo Hebi",
+          "info": "x:2028 y:240"
+        },
+        {
+          "id": 35,
+          "name": "Hang Meiro",
+          "info": "x:732 y:528"
+        },
+        {
+          "id": 52,
+          "name": "Rừng Kappa",
+          "info": "x:780 y:240"
+        },
+        {
+          "id": 68,
+          "name": "Núi Anzen",
+          "info": "x:660 y:360"
+        }
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "slug": "samurai-chien-tuong-116",
+    "name": "Samurai chiến tướng Boss · #mob_116",
+    "url": "https://nubagame.com/thu-vien-nso/boss/samurai-chien-tuong-116/",
+    "badges": [
+      "Boss",
+      "Lv.65",
+      "Cấp",
+      "65",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 24,
+          "name": "Đỉnh Ichidai",
+          "info": "x:1284 y:432"
+        },
+        {
+          "id": 41,
+          "name": "Khu đá đỏ Akai",
+          "info": "x:1020 y:336"
+        },
+        {
+          "id": 45,
+          "name": "Hang núi Kurai",
+          "info": "x:1044 y:672"
+        },
+        {
+          "id": 59,
+          "name": "Mũi Hone",
+          "info": "x:996 y:288"
+        }
+      ]
+    }
+  },
+  {
+    "id": 138,
+    "slug": "son-vuong-138",
+    "name": "Sơn vương Boss · #mob_138",
+    "url": "https://nubagame.com/thu-vien-nso/boss/son-vuong-138/",
+    "badges": [
+      "Boss",
+      "Lv.75",
+      "Cấp",
+      "75",
+      "HP",
+      "120.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 128,
+          "name": "Sơn vương trại",
+          "info": "x:756 y:672"
+        },
+        {
+          "id": 128,
+          "name": "Sơn vương trại",
+          "info": "x:708 y:672"
+        }
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "slug": "hoa-nguu-vuong-139",
+    "name": "Hỏa ngưu vương Boss · #mob_139",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hoa-nguu-vuong-139/",
+    "badges": [
+      "Boss",
+      "Lv.75",
+      "Cấp",
+      "75",
+      "HP",
+      "150.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 19,
+          "name": "Ngôi đền Orochi",
+          "info": "x:996 y:264"
+        },
+        {
+          "id": 36,
+          "name": "Đồng Kisei",
+          "info": "x:1476 y:264"
+        },
+        {
+          "id": 54,
+          "name": "Đền Harumoto",
+          "info": "x:516 y:192"
+        }
+      ]
+    }
+  },
+  {
+    "id": 140,
+    "slug": "tu-loi-dieu-thien-long-140",
+    "name": "Tử Lôi Diệu Thiên Long Boss · #mob_140",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tu-loi-dieu-thien-long-140/",
+    "badges": [
+      "Boss",
+      "Lv.50",
+      "Cấp",
+      "50",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 2,
+          "name": "Khu luyện tập",
+          "info": "x:756 y:144"
+        },
+        {
+          "id": 28,
+          "name": "Ký túc xá Haruna",
+          "info": "x:948 y:288"
+        }
+      ]
+    }
+  },
+  {
+    "id": 141,
+    "slug": "hoa-ky-lan-141",
+    "name": "Hỏa Kỳ Lân Boss · #mob_141",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hoa-ky-lan-141/",
+    "badges": [
+      "Boss",
+      "Lv.55",
+      "Cấp",
+      "55",
+      "HP",
+      "2.000.000.000",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 3,
+          "name": "Đồng Hachi",
+          "info": "x:900 y:312"
+        },
+        {
+          "id": 26,
+          "name": "Cánh đồng Fuki",
+          "info": "x:996 y:264"
+        },
+        {
+          "id": 71,
+          "name": "Rừng già",
+          "info": "x:996 y:408"
+        }
+      ]
+    }
+  },
+  {
+    "id": 144,
+    "slug": "phu-thuy-bi-ngo-144",
+    "name": "Phù thủy Bí Ngô Boss · #mob_144",
+    "url": "https://nubagame.com/thu-vien-nso/boss/phu-thuy-bi-ngo-144/",
+    "badges": [
+      "Boss",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 160,
+    "slug": "bi-ngo-dai-dau-quy-160",
+    "name": "Bí ngô đại đầu quỷ Boss · #mob_160",
+    "url": "https://nubagame.com/thu-vien-nso/boss/bi-ngo-dai-dau-quy-160/",
+    "badges": [
+      "Boss",
+      "Lv.60",
+      "Cấp",
+      "60",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 11,
+          "name": "Miếu Kamo",
+          "info": "x:804 y:720"
+        },
+        {
+          "id": 18,
+          "name": "Sân đền Orochi",
+          "info": "x:276 y:192"
+        },
+        {
+          "id": 44,
+          "name": "Đỉnh Okama",
+          "info": "x:636 y:672"
+        },
+        {
+          "id": 50,
+          "name": "Rừng Kanashii",
+          "info": "x:204 y:432"
+        },
+        {
+          "id": 68,
+          "name": "Núi Anzen",
+          "info": "x:636 y:648"
+        }
+      ]
+    }
+  },
+  {
+    "id": 161,
+    "slug": "tu-loi-dieu-thien-long-161",
+    "name": "Tử Lôi Diệu Thiên Long Boss · #mob_161",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tu-loi-dieu-thien-long-161/",
+    "badges": [
+      "Boss",
+      "HP",
+      "150.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 134,
+          "name": "Núi Doragon",
+          "info": "x:540 y:144"
+        }
+      ]
+    }
+  },
+  {
+    "id": 162,
+    "slug": "hoa-ky-lan-162",
+    "name": "Hỏa Kỳ Lân Boss · #mob_162",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hoa-ky-lan-162/",
+    "badges": [
+      "Boss",
+      "HP",
+      "2.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 136,
+          "name": "Vực Yunikoon",
+          "info": "x:564 y:144"
+        }
+      ]
+    }
+  },
+  {
+    "id": 163,
+    "slug": "phu-thuy-bi-ngo-163",
+    "name": "Phù thủy Bí Ngô Boss · #mob_163",
+    "url": "https://nubagame.com/thu-vien-nso/boss/phu-thuy-bi-ngo-163/",
+    "badges": [
+      "Boss",
+      "HP",
+      "150.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 135,
+          "name": "Rừng Majo",
+          "info": "x:132 y:240"
+        }
+      ]
+    }
+  },
+  {
+    "id": 164,
+    "slug": "bang-de-164",
+    "name": "Băng Đế Boss · #mob_164",
+    "url": "https://nubagame.com/thu-vien-nso/boss/bang-de-164/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 137,
+          "name": "Động Kingu",
+          "info": "x:2676 y:408"
+        }
+      ]
+    }
+  },
+  {
+    "id": 165,
+    "slug": "bang-vuong-165",
+    "name": "Băng Vương Boss · #mob_165",
+    "url": "https://nubagame.com/thu-vien-nso/boss/bang-vuong-165/",
+    "badges": [
+      "Boss",
+      "Lv.60",
+      "Cấp",
+      "60",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 39,
+          "name": "Sông băng Yamato",
+          "info": "x:1044 y:240"
+        },
+        {
+          "id": 40,
+          "name": "Cánh đồng Hiya",
+          "info": "x:1164 y:336"
+        },
+        {
+          "id": 44,
+          "name": "Đỉnh Okama",
+          "info": "x:612 y:672"
+        },
+        {
+          "id": 46,
+          "name": "Hồ Stuki",
+          "info": "x:1092 y:672"
+        },
+        {
+          "id": 47,
+          "name": "Hẻm núi Takana",
+          "info": "x:1452 y:408"
+        },
+        {
+          "id": 63,
+          "name": "Hang Ha",
+          "info": "x:756 y:264"
+        },
+        {
+          "id": 65,
+          "name": "Mũi Nuranura",
+          "info": "x:276 y:312"
+        }
+      ]
+    }
+  },
+  {
+    "id": 166,
+    "slug": "son-tinh-166",
+    "name": "Sơn Tinh Boss · #mob_166",
+    "url": "https://nubagame.com/thu-vien-nso/boss/son-tinh-166/",
+    "badges": [
+      "Boss",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "6",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 167,
+    "slug": "thuy-tinh-167",
+    "name": "Thủy Tinh Boss · #mob_167",
+    "url": "https://nubagame.com/thu-vien-nso/boss/thuy-tinh-167/",
+    "badges": [
+      "Boss",
+      "HP",
+      "100.000.000",
+      "Tốc độ",
+      "6",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 198,
+    "slug": "lao-dai-198",
+    "name": "Lão Đại Boss · #mob_198",
+    "url": "https://nubagame.com/thu-vien-nso/boss/lao-dai-198/",
+    "badges": [
+      "Boss",
+      "Lv.99",
+      "Cấp",
+      "99",
+      "HP",
+      "500.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 159,
+          "name": "Tam Nhân Quan 3",
+          "info": "x:588 y:600"
+        }
+      ]
+    }
+  },
+  {
+    "id": 199,
+    "slug": "lao-tam-199",
+    "name": "Lão Tam Boss · #mob_199",
+    "url": "https://nubagame.com/thu-vien-nso/boss/lao-tam-199/",
+    "badges": [
+      "Boss",
+      "Lv.99",
+      "Cấp",
+      "99",
+      "HP",
+      "500.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 157,
+          "name": "Tam Nhân Quan 1",
+          "info": "x:900 y:240"
+        }
+      ]
+    }
+  },
+  {
+    "id": 200,
+    "slug": "lao-nhi-200",
+    "name": "Lão Nhị Boss · #mob_200",
+    "url": "https://nubagame.com/thu-vien-nso/boss/lao-nhi-200/",
+    "badges": [
+      "Boss",
+      "Lv.99",
+      "Cấp",
+      "99",
+      "HP",
+      "500.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 158,
+          "name": "Tam Nhân Quan 2",
+          "info": "x:948 y:432"
+        }
+      ]
+    }
+  },
+  {
+    "id": 201,
+    "slug": "ken-ken-vuong-201",
+    "name": "Kền Kền Vương Boss · #mob_201",
+    "url": "https://nubagame.com/thu-vien-nso/boss/ken-ken-vuong-201/",
+    "badges": [
+      "Boss",
+      "Lv.90",
+      "Cấp",
+      "90",
+      "HP",
+      "2.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 141,
+          "name": "Đoạn Sơn",
+          "info": "x:1308 y:576"
+        }
+      ]
+    }
+  },
+  {
+    "id": 203,
+    "slug": "dai-luc-si-203",
+    "name": "Đại Lực Sĩ Boss · #mob_203",
+    "url": "https://nubagame.com/thu-vien-nso/boss/dai-luc-si-203/",
+    "badges": [
+      "Boss",
+      "Lv.110",
+      "Cấp",
+      "110",
+      "HP",
+      "2.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 143,
+          "name": "Sinh Tử Kiều",
+          "info": "x:972 y:696"
+        }
+      ]
+    }
+  },
+  {
+    "id": 204,
+    "slug": "u-minh-khuyen-204",
+    "name": "U Minh Khuyển Boss · #mob_204",
+    "url": "https://nubagame.com/thu-vien-nso/boss/u-minh-khuyen-204/",
+    "badges": [
+      "Boss",
+      "Lv.100",
+      "Cấp",
+      "100",
+      "HP",
+      "2.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 142,
+          "name": "Đảo Quỷ",
+          "info": "x:1164 y:552"
+        }
+      ]
+    }
+  },
+  {
+    "id": 209,
+    "slug": "my-hau-tuong-209",
+    "name": "Mỹ Hầu Tướng Boss · #mob_209",
+    "url": "https://nubagame.com/thu-vien-nso/boss/my-hau-tuong-209/",
+    "badges": [
+      "Boss",
+      "Lv.100",
+      "Cấp",
+      "100",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 210,
+    "slug": "my-hau-vuong-210",
+    "name": "Mỹ Hầu Vương Boss · #mob_210",
+    "url": "https://nubagame.com/thu-vien-nso/boss/my-hau-vuong-210/",
+    "badges": [
+      "Boss",
+      "Lv.150",
+      "Cấp",
+      "150",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 211,
+    "slug": "hoa-long-211",
+    "name": "Hỏa Long Boss · #mob_211",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hoa-long-211/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 212,
+    "slug": "hai-ma-cap-1-212",
+    "name": "Hải mã cấp 1 Boss · #mob_212",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hai-ma-cap-1-212/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 213,
+    "slug": "hai-ma-cap-2-213",
+    "name": "Hải mã cấp 2 Boss · #mob_213",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hai-ma-cap-2-213/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 214,
+    "slug": "hai-ma-cap-3-214",
+    "name": "Hải mã cấp 3 Boss · #mob_214",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hai-ma-cap-3-214/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 215,
+    "slug": "di-long-cap-1-215",
+    "name": "Dị Long cấp 1 Boss · #mob_215",
+    "url": "https://nubagame.com/thu-vien-nso/boss/di-long-cap-1-215/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 216,
+    "slug": "di-long-cap-2-216",
+    "name": "Dị Long cấp 2 Boss · #mob_216",
+    "url": "https://nubagame.com/thu-vien-nso/boss/di-long-cap-2-216/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 217,
+    "slug": "di-long-cap-3-217",
+    "name": "Dị Long cấp 3 Boss · #mob_217",
+    "url": "https://nubagame.com/thu-vien-nso/boss/di-long-cap-3-217/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 218,
+    "slug": "tuong-giac-218",
+    "name": "Tướng giặc Boss · #mob_218",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tuong-giac-218/",
+    "badges": [
+      "Boss",
+      "Lv.150",
+      "Cấp",
+      "150",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 220,
+    "slug": "hac-long-220",
+    "name": "Hắc Long Boss · #mob_220",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hac-long-220/",
+    "badges": [
+      "Boss",
+      "HP",
+      "100.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "24"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 221,
+    "slug": "ten-trom-221",
+    "name": "Tên trộm Boss · #mob_221",
+    "url": "https://nubagame.com/thu-vien-nso/boss/ten-trom-221/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 222,
+    "slug": "dau-linh-dao-tac-222",
+    "name": "Đầu lĩnh đạo tặc Boss · #mob_222",
+    "url": "https://nubagame.com/thu-vien-nso/boss/dau-linh-dao-tac-222/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "50"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 223,
+    "slug": "tu-ha-ma-than-223",
+    "name": "Tử Hạ Ma Thần Boss · #mob_223",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tu-ha-ma-than-223/",
+    "badges": [
+      "Boss",
+      "Lv.150",
+      "Cấp",
+      "150",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 166,
+          "name": "Đền Kaiza",
+          "info": "x:585 y:2100"
+        },
+        {
+          "id": 166,
+          "name": "Đền Kaiza",
+          "info": "x:585 y:2086"
+        },
+        {
+          "id": 167,
+          "name": "Nghĩa Địa Quan",
+          "info": "x:585 y:2100"
+        }
+      ]
+    }
+  },
+  {
+    "id": 224,
+    "slug": "nguoi-tuyet-224",
+    "name": "Người tuyết Boss · #mob_224",
+    "url": "https://nubagame.com/thu-vien-nso/boss/nguoi-tuyet-224/",
+    "badges": [
+      "Boss",
+      "HP",
+      "3.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "1"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 225,
+    "slug": "hop-bi-an-225",
+    "name": "Hộp bí ẩn Boss · #mob_225",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hop-bi-an-225/",
+    "badges": [
+      "Boss",
+      "HP",
+      "20.200",
+      "Tầm di chuyển",
+      "1"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 2,
+          "name": "Khu luyện tập",
+          "info": "x:1228 y:216"
+        },
+        {
+          "id": 4,
+          "name": "Rừng đào Sakura",
+          "info": "x:1686 y:216"
+        },
+        {
+          "id": 21,
+          "name": "Đồi Fumimen",
+          "info": "x:1050 y:216"
+        },
+        {
+          "id": 23,
+          "name": "Vách Ichidai",
+          "info": "x:389 y:1800"
+        },
+        {
+          "id": 26,
+          "name": "Cánh đồng Fuki",
+          "info": "x:3366 y:240"
+        }
+      ]
+    }
+  },
+  {
+    "id": 226,
+    "slug": "quai-vat-226",
+    "name": "Quái vật Boss · #mob_226",
+    "url": "https://nubagame.com/thu-vien-nso/boss/quai-vat-226/",
+    "badges": [
+      "Boss",
+      "HP",
+      "20.200",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "50"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 227,
+    "slug": "king-heo-227",
+    "name": "King Heo Boss · #mob_227",
+    "url": "https://nubagame.com/thu-vien-nso/boss/king-heo-227/",
+    "badges": [
+      "Boss",
+      "Lv.100",
+      "Cấp",
+      "100",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "50"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 228,
+    "slug": "hoa-thach-vuong-228",
+    "name": "Hoả thạch vương Boss · #mob_228",
+    "url": "https://nubagame.com/thu-vien-nso/boss/hoa-thach-vuong-228/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1.000",
+      "Tốc độ",
+      "3",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 229,
+    "slug": "tuan-loc-229",
+    "name": "Tuần Lộc Boss · #mob_229",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tuan-loc-229/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 230,
+    "slug": "boss-tuan-loc-230",
+    "name": "Boss Tuần Lộc Boss · #mob_230",
+    "url": "https://nubagame.com/thu-vien-nso/boss/boss-tuan-loc-230/",
+    "badges": [
+      "Boss",
+      "Lv.20",
+      "Cấp",
+      "20",
+      "HP",
+      "1.500.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 231,
+    "slug": "chuot-canh-ty-231",
+    "name": "Chuột Canh Tý Boss · #mob_231",
+    "url": "https://nubagame.com/thu-vien-nso/boss/chuot-canh-ty-231/",
+    "badges": [
+      "Boss",
+      "Lv.100",
+      "Cấp",
+      "100",
+      "HP",
+      "1.000.000.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "map": [
+        {
+          "id": 4,
+          "name": "Rừng đào Sakura",
+          "info": "x:1928 y:240"
+        }
+      ]
+    }
+  },
+  {
+    "id": 232,
+    "slug": "koro-king-232",
+    "name": "Koro king Boss · #mob_232",
+    "url": "https://nubagame.com/thu-vien-nso/boss/koro-king-232/",
+    "badges": [
+      "Boss",
+      "HP",
+      "150.000",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 234,
+    "slug": "pet-bi-re-hanh-234",
+    "name": "Pet Bí Rễ Hành Boss · #mob_234",
+    "url": "https://nubagame.com/thu-vien-nso/boss/pet-bi-re-hanh-234/",
+    "badges": [
+      "Boss",
+      "HP",
+      "10",
+      "Tốc độ",
+      "1",
+      "Tầm di chuyển",
+      "70"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 235,
+    "slug": "pet-boru-235",
+    "name": "Pet Boru Boss · #mob_235",
+    "url": "https://nubagame.com/thu-vien-nso/boss/pet-boru-235/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "33"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 236,
+    "slug": "vi-thu-1-236",
+    "name": "Vĩ thú 1 Boss · #mob_236",
+    "url": "https://nubagame.com/thu-vien-nso/boss/vi-thu-1-236/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 237,
+    "slug": "juubi-shinju-237",
+    "name": "Juubi-Shinju Boss · #mob_237",
+    "url": "https://nubagame.com/thu-vien-nso/boss/juubi-shinju-237/",
+    "badges": [
+      "Boss",
+      "HP",
+      "900.000.000",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 238,
+    "slug": "pet-cuu-vi-238",
+    "name": "Pet Cửu Vĩ Boss · #mob_238",
+    "url": "https://nubagame.com/thu-vien-nso/boss/pet-cuu-vi-238/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "72"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 239,
+    "slug": "nhi-vi-239",
+    "name": "Nhị vĩ Boss · #mob_239",
+    "url": "https://nubagame.com/thu-vien-nso/boss/nhi-vi-239/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 240,
+    "slug": "nhat-vi-240",
+    "name": "Nhất vĩ Boss · #mob_240",
+    "url": "https://nubagame.com/thu-vien-nso/boss/nhat-vi-240/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 241,
+    "slug": "tam-vi-241",
+    "name": "Tam vĩ Boss · #mob_241",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tam-vi-241/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 242,
+    "slug": "tu-vi-242",
+    "name": "Tứ vĩ Boss · #mob_242",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tu-vi-242/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 243,
+    "slug": "luc-vi-243",
+    "name": "Lục vĩ Boss · #mob_243",
+    "url": "https://nubagame.com/thu-vien-nso/boss/luc-vi-243/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 244,
+    "slug": "that-vi-244",
+    "name": "Thất vĩ Boss · #mob_244",
+    "url": "https://nubagame.com/thu-vien-nso/boss/that-vi-244/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 245,
+    "slug": "bat-vi-245",
+    "name": "Bát vĩ Boss · #mob_245",
+    "url": "https://nubagame.com/thu-vien-nso/boss/bat-vi-245/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 246,
+    "slug": "cuu-vi-246",
+    "name": "Cửu vĩ Boss · #mob_246",
+    "url": "https://nubagame.com/thu-vien-nso/boss/cuu-vi-246/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 247,
+    "slug": "nhat-vi-bao-bao-247",
+    "name": "Nhất vĩ bảo bảo Boss · #mob_247",
+    "url": "https://nubagame.com/thu-vien-nso/boss/nhat-vi-bao-bao-247/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 248,
+    "slug": "nhi-vi-bao-bao-248",
+    "name": "Nhị vĩ bảo bảo Boss · #mob_248",
+    "url": "https://nubagame.com/thu-vien-nso/boss/nhi-vi-bao-bao-248/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 249,
+    "slug": "tam-vi-bao-bao-249",
+    "name": "Tam vĩ bảo bảo Boss · #mob_249",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tam-vi-bao-bao-249/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 250,
+    "slug": "tu-vi-bao-bao-250",
+    "name": "Tứ vĩ bảo bảo Boss · #mob_250",
+    "url": "https://nubagame.com/thu-vien-nso/boss/tu-vi-bao-bao-250/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 251,
+    "slug": "ngu-vi-bao-bao-251",
+    "name": "Ngũ vĩ bảo bảo Boss · #mob_251",
+    "url": "https://nubagame.com/thu-vien-nso/boss/ngu-vi-bao-bao-251/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 252,
+    "slug": "luc-vi-bao-bao-252",
+    "name": "Lục vĩ bảo bảo Boss · #mob_252",
+    "url": "https://nubagame.com/thu-vien-nso/boss/luc-vi-bao-bao-252/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 253,
+    "slug": "that-vi-bao-bao-253",
+    "name": "Thất vĩ bảo bảo Boss · #mob_253",
+    "url": "https://nubagame.com/thu-vien-nso/boss/that-vi-bao-bao-253/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 254,
+    "slug": "bat-vi-bao-bao-254",
+    "name": "Bát vĩ bảo bảo Boss · #mob_254",
+    "url": "https://nubagame.com/thu-vien-nso/boss/bat-vi-bao-bao-254/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 255,
+    "slug": "cuu-vi-bao-bao-255",
+    "name": "Cửu vĩ bảo bảo Boss · #mob_255",
+    "url": "https://nubagame.com/thu-vien-nso/boss/cuu-vi-bao-bao-255/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  },
+  {
+    "id": 256,
+    "slug": "ngu-vi-256",
+    "name": "Ngũ vĩ Boss · #mob_256",
+    "url": "https://nubagame.com/thu-vien-nso/boss/ngu-vi-256/",
+    "badges": [
+      "Boss",
+      "HP",
+      "1",
+      "Tốc độ",
+      "2",
+      "Tầm di chuyển",
+      "120"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {}
+  }
+]

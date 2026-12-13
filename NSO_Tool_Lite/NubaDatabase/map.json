@@ -1,0 +1,7403 @@
+[
+  {
+    "id": 0,
+    "name": "Nhà thi đấu Haruna                Bản đồ · ID 0",
+    "neighbors": [],
+    "npcs": [
+      {
+        "id": 11,
+        "name": "Thầy Kazeto",
+        "x": 1000,
+        "y": 240
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 1,
+    "name": "Trường Hirosaki                Bản đồ · ID 1",
+    "neighbors": [
+      2,
+      3
+    ],
+    "npcs": [
+      {
+        "id": 2,
+        "name": "Ameji",
+        "x": 1044,
+        "y": 408
+      },
+      {
+        "id": 9,
+        "name": "Cô Toyotomi",
+        "x": 828,
+        "y": 312
+      },
+      {
+        "id": 42,
+        "name": "Em bé",
+        "x": 130,
+        "y": 264
+      },
+      {
+        "id": 1,
+        "name": "Furoya",
+        "x": 444,
+        "y": 408
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 204,
+        "y": 192
+      },
+      {
+        "id": 41,
+        "name": "Hoa mai",
+        "x": 1345,
+        "y": 408
+      },
+      {
+        "id": 32,
+        "name": "Kagai",
+        "x": 1380,
+        "y": 288
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1188,
+        "y": 288
+      },
+      {
+        "id": 0,
+        "name": "Kanata",
+        "x": 612,
+        "y": 288
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1452,
+        "y": 408
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 1212,
+        "y": 408
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 372,
+        "y": 288
+      },
+      {
+        "id": 25,
+        "name": "Rikudou",
+        "x": 1716,
+        "y": 360
+      },
+      {
+        "id": 28,
+        "name": "Shinwa",
+        "x": 300,
+        "y": 192
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 612,
+        "y": 408
+      },
+      {
+        "id": 33,
+        "name": "Tiên nữ",
+        "x": 1092,
+        "y": 168
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 1788,
+        "y": 360
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 156,
+        "y": 384
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 1620,
+        "y": 360,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Khu luyện tập                Bản đồ · ID 2",
+    "neighbors": [
+      1,
+      6
+    ],
+    "npcs": [
+      {
+        "id": 41,
+        "name": "Hoa mai",
+        "x": 1000,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1380,
+        "y": 216
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1092,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 225,
+        "name": "Hộp bí ẩn",
+        "level": 0,
+        "isBoss": true,
+        "x": 1228,
+        "y": 216,
+        "count": 1
+      },
+      {
+        "id": 140,
+        "name": "Tử Lôi Diệu Thiên Long",
+        "level": 50,
+        "isBoss": true,
+        "x": 756,
+        "y": 144,
+        "count": 1
+      },
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 396,
+        "y": 264,
+        "count": 2
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 1188,
+        "y": 216,
+        "count": 8
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 228,
+        "y": 216,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Đồng Hachi                Bản đồ · ID 3",
+    "neighbors": [
+      1,
+      4
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 288
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1356,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1116,
+        "y": 312
+      }
+    ],
+    "mobs": [
+      {
+        "id": 141,
+        "name": "Hỏa Kỳ Lân",
+        "level": 55,
+        "isBoss": true,
+        "x": 900,
+        "y": 312,
+        "count": 1
+      },
+      {
+        "id": 5,
+        "name": "Rùa vàng",
+        "level": 10,
+        "isBoss": false,
+        "x": 708,
+        "y": 312,
+        "count": 8
+      },
+      {
+        "id": 10,
+        "name": "Ong vàng",
+        "level": 10,
+        "isBoss": false,
+        "x": 348,
+        "y": 264,
+        "count": 9
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Rừng đào Sakura                Bản đồ · ID 4",
+    "neighbors": [
+      3,
+      5
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2796,
+        "y": 216
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 2196,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 225,
+        "name": "Hộp bí ẩn",
+        "level": 0,
+        "isBoss": true,
+        "x": 1686,
+        "y": 216,
+        "count": 1
+      },
+      {
+        "id": 231,
+        "name": "Chuột Canh Tý",
+        "level": 100,
+        "isBoss": true,
+        "x": 1928,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 6,
+        "name": "Nhện đốm",
+        "level": 11,
+        "isBoss": false,
+        "x": 1236,
+        "y": 216,
+        "count": 19
+      },
+      {
+        "id": 12,
+        "name": "Cóc lục",
+        "level": 12,
+        "isBoss": false,
+        "x": 2436,
+        "y": 264,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Rừng trúc Utra                Bản đồ · ID 5",
+    "neighbors": [
+      4,
+      7
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 144
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1836,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1188,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 13,
+        "name": "Dơi",
+        "level": 13,
+        "isBoss": false,
+        "x": 204,
+        "y": 216,
+        "count": 9
+      },
+      {
+        "id": 14,
+        "name": "Bướm lửa",
+        "level": 14,
+        "isBoss": false,
+        "x": 300,
+        "y": 240,
+        "count": 9
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Thác Kitajima                Bản đồ · ID 6",
+    "neighbors": [
+      2,
+      7,
+      20,
+      21
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 348,
+        "y": 672
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 276,
+        "y": 1632
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 120
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 372,
+        "y": 1560
+      }
+    ],
+    "mobs": [
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 132,
+        "y": 168,
+        "count": 11
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 204,
+        "y": 216,
+        "count": 16
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 300,
+        "y": 1872,
+        "count": 2
+      },
+      {
+        "id": 54,
+        "name": "Thảo dược",
+        "level": 8,
+        "isBoss": false,
+        "x": 156,
+        "y": 1848,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Rừng Mishima                Bản đồ · ID 7",
+    "neighbors": [
+      5,
+      6,
+      8
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 5892,
+        "y": 288
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 3636,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 804,
+        "y": 168
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 16,
+        "name": "Piranha",
+        "level": 16,
+        "isBoss": false,
+        "x": 1620,
+        "y": 312,
+        "count": 15
+      },
+      {
+        "id": 17,
+        "name": "Kiếm quỷ",
+        "level": 17,
+        "isBoss": false,
+        "x": 276,
+        "y": 264,
+        "count": 26
+      },
+      {
+        "id": 19,
+        "name": "Chuồn chuồn",
+        "level": 19,
+        "isBoss": false,
+        "x": 420,
+        "y": 144,
+        "count": 19
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Sông Watamaro                Bản đồ · ID 8",
+    "neighbors": [
+      7,
+      9
+    ],
+    "npcs": [
+      {
+        "id": 15,
+        "name": "Fujiwara",
+        "x": 1596,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1836,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 168
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 468,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 20,
+        "name": "Sâu xanh",
+        "level": 20,
+        "isBoss": false,
+        "x": 708,
+        "y": 168,
+        "count": 8
+      },
+      {
+        "id": 21,
+        "name": "Piranha đỏ",
+        "level": 21,
+        "isBoss": false,
+        "x": 252,
+        "y": 240,
+        "count": 14
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Nghĩa địa Izuko                Bản đồ · ID 9",
+    "neighbors": [
+      8,
+      10
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1476,
+        "y": 96
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 780,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 19,
+        "name": "Chuồn chuồn",
+        "level": 19,
+        "isBoss": false,
+        "x": 492,
+        "y": 240,
+        "count": 4
+      },
+      {
+        "id": 20,
+        "name": "Sâu xanh",
+        "level": 20,
+        "isBoss": false,
+        "x": 1020,
+        "y": 192,
+        "count": 5
+      },
+      {
+        "id": 21,
+        "name": "Piranha đỏ",
+        "level": 21,
+        "isBoss": false,
+        "x": 684,
+        "y": 288,
+        "count": 8
+      },
+      {
+        "id": 22,
+        "name": "Chuột đồng",
+        "level": 22,
+        "isBoss": false,
+        "x": 1524,
+        "y": 192,
+        "count": 11
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Làng Kojin                Bản đồ · ID 10",
+    "neighbors": [
+      9,
+      11
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 396,
+        "y": 192
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1116,
+        "y": 120
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 1284,
+        "y": 120
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1500,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 228,
+        "y": 288
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 1044,
+        "y": 216
+      },
+      {
+        "id": 19,
+        "name": "Kirin",
+        "x": 732,
+        "y": 288
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 324,
+        "y": 96
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 564,
+        "y": 168
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1452,
+        "y": 120
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1572,
+        "y": 264
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 876,
+        "y": 168
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 1140,
+        "y": 216
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 1236,
+        "y": 216
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 1740,
+        "y": 216
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 84,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 540,
+        "y": 264,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Miếu Kamo                Bản đồ · ID 11",
+    "neighbors": [
+      10,
+      12
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 828,
+        "y": 72
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 876,
+        "y": 720
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 372,
+        "y": 552
+      }
+    ],
+    "mobs": [
+      {
+        "id": 160,
+        "name": "Bí ngô đại đầu quỷ",
+        "level": 60,
+        "isBoss": true,
+        "x": 804,
+        "y": 720,
+        "count": 1
+      },
+      {
+        "id": 25,
+        "name": "Ốc bưu",
+        "level": 25,
+        "isBoss": false,
+        "x": 84,
+        "y": 288,
+        "count": 20
+      },
+      {
+        "id": 27,
+        "name": "Châu chấu",
+        "level": 27,
+        "isBoss": false,
+        "x": 132,
+        "y": 888,
+        "count": 23
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Miếu Oboko                Bản đồ · ID 12",
+    "neighbors": [
+      11,
+      57
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2076,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 288
+      }
+    ],
+    "mobs": [
+      {
+        "id": 28,
+        "name": "Muỗi vằn",
+        "level": 28,
+        "isBoss": false,
+        "x": 1164,
+        "y": 240,
+        "count": 6
+      },
+      {
+        "id": 30,
+        "name": "Quỷ băng",
+        "level": 30,
+        "isBoss": false,
+        "x": 516,
+        "y": 288,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Rừng gỗ Kouji                Bản đồ · ID 13",
+    "neighbors": [
+      14,
+      57
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 876,
+        "y": 432
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 192
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 588,
+        "y": 312
+      }
+    ],
+    "mobs": [
+      {
+        "id": 34,
+        "name": "Rùa tai xanh",
+        "level": 34,
+        "isBoss": false,
+        "x": 756,
+        "y": 552,
+        "count": 8
+      },
+      {
+        "id": 37,
+        "name": "Rết tinh",
+        "level": 37,
+        "isBoss": false,
+        "x": 396,
+        "y": 480,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Rừng Aokigahara                Bản đồ · ID 14",
+    "neighbors": [
+      13,
+      15
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1860,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1716,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 1476,
+        "y": 96,
+        "count": 1
+      },
+      {
+        "id": 41,
+        "name": "Dơi lửa",
+        "level": 41,
+        "isBoss": false,
+        "x": 684,
+        "y": 240,
+        "count": 28
+      },
+      {
+        "id": 42,
+        "name": "Ốc ma",
+        "level": 42,
+        "isBoss": false,
+        "x": 564,
+        "y": 312,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Vách núi Ito                Bản đồ · ID 15",
+    "neighbors": [
+      14,
+      16
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1356,
+        "y": 120
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 300,
+        "y": 168
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 876,
+        "y": 216,
+        "count": 1
+      },
+      {
+        "id": 43,
+        "name": "Chuột chũi",
+        "level": 43,
+        "isBoss": false,
+        "x": 180,
+        "y": 96,
+        "count": 16
+      },
+      {
+        "id": 44,
+        "name": "Dù ma",
+        "level": 44,
+        "isBoss": false,
+        "x": 732,
+        "y": 96,
+        "count": 18
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Thung lũng Taira                Bản đồ · ID 16",
+    "neighbors": [
+      15,
+      17
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 900,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 516,
+        "y": 312
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 492,
+        "y": 384,
+        "count": 1
+      },
+      {
+        "id": 47,
+        "name": "Cá hổ",
+        "level": 47,
+        "isBoss": false,
+        "x": 708,
+        "y": 600,
+        "count": 8
+      },
+      {
+        "id": 50,
+        "name": "Cua đá",
+        "level": 50,
+        "isBoss": false,
+        "x": 876,
+        "y": 360,
+        "count": 20
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Làng Sanzu                Bản đồ · ID 17",
+    "neighbors": [
+      16,
+      18
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 1068,
+        "y": 240
+      },
+      {
+        "id": 22,
+        "name": "Guriin",
+        "x": 372,
+        "y": 288
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 660,
+        "y": 264
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 1164,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1332,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 252,
+        "y": 264
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 876,
+        "y": 240
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 180,
+        "y": 264
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 348,
+        "y": 288
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 612,
+        "y": 288
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1260,
+        "y": 240
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1548,
+        "y": 192
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 732,
+        "y": 240
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 972,
+        "y": 240
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 132,
+        "y": 264
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 1452,
+        "y": 264
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 18,
+    "name": "Sân đền Orochi                Bản đồ · ID 18",
+    "neighbors": [
+      17,
+      19
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1740,
+        "y": 360
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 948,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 160,
+        "name": "Bí ngô đại đầu quỷ",
+        "level": 60,
+        "isBoss": true,
+        "x": 276,
+        "y": 192,
+        "count": 1
+      },
+      {
+        "id": 60,
+        "name": "Ma đêm",
+        "level": 60,
+        "isBoss": false,
+        "x": 204,
+        "y": 168,
+        "count": 27
+      },
+      {
+        "id": 61,
+        "name": "Bướm phấn",
+        "level": 61,
+        "isBoss": false,
+        "x": 972,
+        "y": 192,
+        "count": 17
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Ngôi đền Orochi                Bản đồ · ID 19",
+    "neighbors": [
+      18,
+      58
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1620,
+        "y": 336
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 348,
+        "y": 312
+      }
+    ],
+    "mobs": [
+      {
+        "id": 139,
+        "name": "Hỏa ngưu vương",
+        "level": 75,
+        "isBoss": true,
+        "x": 996,
+        "y": 264,
+        "count": 1
+      },
+      {
+        "id": 129,
+        "name": "Nhất chân tộc",
+        "level": 71,
+        "isBoss": false,
+        "x": 84,
+        "y": 264,
+        "count": 46
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Chân thác Kitajima                Bản đồ · ID 20",
+    "neighbors": [
+      6
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 420,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 900,
+        "y": 144
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 84,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 756,
+        "y": 240,
+        "count": 4
+      },
+      {
+        "id": 54,
+        "name": "Thảo dược",
+        "level": 8,
+        "isBoss": false,
+        "x": 708,
+        "y": 240,
+        "count": 11
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Đồi Fumimen                Bản đồ · ID 21",
+    "neighbors": [
+      6,
+      22
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 756,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1620,
+        "y": 360
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1380,
+        "y": 360
+      }
+    ],
+    "mobs": [
+      {
+        "id": 225,
+        "name": "Hộp bí ẩn",
+        "level": 0,
+        "isBoss": true,
+        "x": 1050,
+        "y": 216,
+        "count": 1
+      },
+      {
+        "id": 1,
+        "name": "Ốc sên",
+        "level": 3,
+        "isBoss": false,
+        "x": 708,
+        "y": 408,
+        "count": 15
+      },
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 1140,
+        "y": 480,
+        "count": 4
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 1332,
+        "y": 312,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Làng Tone                Bản đồ · ID 22",
+    "neighbors": [
+      21,
+      23
+    ],
+    "npcs": [
+      {
+        "id": 37,
+        "name": "Admin",
+        "x": 2100,
+        "y": 144
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 2124,
+        "y": 288
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 540,
+        "y": 216
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 732,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 420,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2796,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1548,
+        "y": 288
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 1140,
+        "y": 240
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 636,
+        "y": 216
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 1140,
+        "y": 144
+      },
+      {
+        "id": 12,
+        "name": "Tajima",
+        "x": 1764,
+        "y": 240
+      },
+      {
+        "id": 39,
+        "name": "Tashino",
+        "x": 870,
+        "y": 216
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 276,
+        "y": 216
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 2676,
+        "y": 240
+      },
+      {
+        "id": 44,
+        "name": "Uzumaki",
+        "x": 478,
+        "y": 216
+      },
+      {
+        "id": 36,
+        "name": "Vua Hùng",
+        "x": 2100,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 1908,
+        "y": 264,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Vách Ichidai                Bản đồ · ID 23",
+    "neighbors": [
+      22,
+      25,
+      69
+    ],
+    "npcs": [
+      {
+        "id": 42,
+        "name": "Em bé",
+        "x": 400,
+        "y": 1800
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 468,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 156,
+        "y": 1728
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 180,
+        "y": 720
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 516,
+        "y": 168
+      }
+    ],
+    "mobs": [
+      {
+        "id": 225,
+        "name": "Hộp bí ẩn",
+        "level": 0,
+        "isBoss": true,
+        "x": 389,
+        "y": 1800,
+        "count": 1
+      },
+      {
+        "id": 1,
+        "name": "Ốc sên",
+        "level": 3,
+        "isBoss": false,
+        "x": 396,
+        "y": 1296,
+        "count": 16
+      },
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 612,
+        "y": 504,
+        "count": 12
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 612,
+        "y": 96,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Đỉnh Ichidai                Bản đồ · ID 24",
+    "neighbors": [
+      36,
+      59
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 408
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1860,
+        "y": 312
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 876,
+        "y": 408
+      }
+    ],
+    "mobs": [
+      {
+        "id": 116,
+        "name": "Samurai chiến tướng",
+        "level": 65,
+        "isBoss": true,
+        "x": 1284,
+        "y": 432,
+        "count": 1
+      },
+      {
+        "id": 62,
+        "name": "Cá đèn",
+        "level": 62,
+        "isBoss": false,
+        "x": 180,
+        "y": 384,
+        "count": 9
+      },
+      {
+        "id": 65,
+        "name": "Bò cạp lửa",
+        "level": 65,
+        "isBoss": false,
+        "x": 204,
+        "y": 312,
+        "count": 41
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Đồi Kokoro                Bản đồ · ID 25",
+    "neighbors": [
+      23,
+      26
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 468,
+        "y": 144
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2316,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 372,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 876,
+        "y": 144,
+        "count": 10
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 108,
+        "y": 240,
+        "count": 5
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 1260,
+        "y": 48,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Cánh đồng Fuki                Bản đồ · ID 26",
+    "neighbors": [
+      25,
+      27
+    ],
+    "npcs": [
+      {
+        "id": 41,
+        "name": "Hoa mai",
+        "x": 3060,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 3516,
+        "y": 240
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 708,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 225,
+        "name": "Hộp bí ẩn",
+        "level": 0,
+        "isBoss": true,
+        "x": 3366,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 141,
+        "name": "Hỏa Kỳ Lân",
+        "level": 55,
+        "isBoss": true,
+        "x": 996,
+        "y": 264,
+        "count": 1
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 252,
+        "y": 240,
+        "count": 11
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 1908,
+        "y": 144,
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Trường Haruna                Bản đồ · ID 27",
+    "neighbors": [
+      26,
+      28
+    ],
+    "npcs": [
+      {
+        "id": 2,
+        "name": "Ameji",
+        "x": 2148,
+        "y": 360
+      },
+      {
+        "id": 42,
+        "name": "Em bé",
+        "x": 165,
+        "y": 312
+      },
+      {
+        "id": 1,
+        "name": "Furoya",
+        "x": 1956,
+        "y": 360
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 396,
+        "y": 192
+      },
+      {
+        "id": 41,
+        "name": "Hoa mai",
+        "x": 326,
+        "y": 144
+      },
+      {
+        "id": 32,
+        "name": "Kagai",
+        "x": 756,
+        "y": 408
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 2172,
+        "y": 240
+      },
+      {
+        "id": 0,
+        "name": "Kanata",
+        "x": 1764,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2580,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 420,
+        "y": 360
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 1884,
+        "y": 240
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 1740,
+        "y": 240
+      },
+      {
+        "id": 25,
+        "name": "Rikudou",
+        "x": 852,
+        "y": 408
+      },
+      {
+        "id": 28,
+        "name": "Shinwa",
+        "x": 396,
+        "y": 312
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 2004,
+        "y": 240
+      },
+      {
+        "id": 11,
+        "name": "Thầy Kazeto",
+        "x": 1236,
+        "y": 360
+      },
+      {
+        "id": 33,
+        "name": "Tiên nữ",
+        "x": 2484,
+        "y": 264
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 2772,
+        "y": 384
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 588,
+        "y": 408
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 252,
+        "y": 144,
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Ký túc xá Haruna                Bản đồ · ID 28",
+    "neighbors": [
+      27,
+      60
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 180,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 140,
+        "name": "Tử Lôi Diệu Thiên Long",
+        "level": 50,
+        "isBoss": true,
+        "x": 948,
+        "y": 288,
+        "count": 1
+      },
+      {
+        "id": 5,
+        "name": "Rùa vàng",
+        "level": 10,
+        "isBoss": false,
+        "x": 948,
+        "y": 168,
+        "count": 18
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Hang Aka                Bản đồ · ID 29",
+    "neighbors": [
+      30,
+      60
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 156,
+        "y": 72
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 300,
+        "y": 888
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1284,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1452,
+        "y": 840
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 108,
+        "y": 912
+      }
+    ],
+    "mobs": [
+      {
+        "id": 8,
+        "name": "Muỗi rừng",
+        "level": 13,
+        "isBoss": false,
+        "x": 228,
+        "y": 72,
+        "count": 15
+      },
+      {
+        "id": 9,
+        "name": "Quỷ 1 chân",
+        "level": 14,
+        "isBoss": false,
+        "x": 372,
+        "y": 480,
+        "count": 17
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Suối Akagi                Bản đồ · ID 30",
+    "neighbors": [
+      29,
+      31
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2820,
+        "y": 288
+      }
+    ],
+    "mobs": [
+      {
+        "id": 16,
+        "name": "Piranha",
+        "level": 16,
+        "isBoss": false,
+        "x": 1308,
+        "y": 192,
+        "count": 14
+      },
+      {
+        "id": 18,
+        "name": "Bọ nón cối",
+        "level": 18,
+        "isBoss": false,
+        "x": 276,
+        "y": 264,
+        "count": 18
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Bờ biển Oura                Bản đồ · ID 31",
+    "neighbors": [
+      30,
+      32
+    ],
+    "npcs": [
+      {
+        "id": 14,
+        "name": "Hashimoto",
+        "x": 2028,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2052,
+        "y": 48
+      }
+    ],
+    "mobs": [
+      {
+        "id": 18,
+        "name": "Bọ nón cối",
+        "level": 18,
+        "isBoss": false,
+        "x": 876,
+        "y": 216,
+        "count": 7
+      },
+      {
+        "id": 19,
+        "name": "Chuồn chuồn",
+        "level": 19,
+        "isBoss": false,
+        "x": 420,
+        "y": 240,
+        "count": 11
+      },
+      {
+        "id": 20,
+        "name": "Sâu xanh",
+        "level": 20,
+        "isBoss": false,
+        "x": 348,
+        "y": 264,
+        "count": 9
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Làng chài                Bản đồ · ID 32",
+    "neighbors": [
+      31,
+      61
+    ],
+    "npcs": [
+      {
+        "id": 18,
+        "name": "Bà Rei",
+        "x": 2124,
+        "y": 336
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 1860,
+        "y": 168
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1212,
+        "y": 384
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 1548,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2604,
+        "y": 408
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1860,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 348,
+        "y": 384
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 876,
+        "y": 336
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 636,
+        "y": 168
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1308,
+        "y": 96
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1716,
+        "y": 384
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 2388,
+        "y": 384
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 276,
+        "y": 384
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 1548,
+        "y": 360
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 1188,
+        "y": 288
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 2460,
+        "y": 384
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 204,
+        "y": 384
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 33,
+    "name": "Rừng Moshio                Bản đồ · ID 33",
+    "neighbors": [
+      34,
+      61
+    ],
+    "npcs": [
+      {
+        "id": 17,
+        "name": "Jaian",
+        "x": 3180,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 3276,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 372,
+        "y": 144
+      }
+    ],
+    "mobs": [
+      {
+        "id": 25,
+        "name": "Ốc bưu",
+        "level": 25,
+        "isBoss": false,
+        "x": 516,
+        "y": 192,
+        "count": 8
+      },
+      {
+        "id": 26,
+        "name": "Khỉ",
+        "level": 26,
+        "isBoss": false,
+        "x": 636,
+        "y": 192,
+        "count": 9
+      },
+      {
+        "id": 27,
+        "name": "Châu chấu",
+        "level": 27,
+        "isBoss": false,
+        "x": 2388,
+        "y": 168,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Đảo Hebi                Bản đồ · ID 34",
+    "neighbors": [
+      33,
+      35
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2340,
+        "y": 216
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 900,
+        "y": 144
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 2028,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 31,
+        "name": "Quỷ hoa",
+        "level": 31,
+        "isBoss": false,
+        "x": 1692,
+        "y": 288,
+        "count": 19
+      },
+      {
+        "id": 32,
+        "name": "Bọ hung",
+        "level": 32,
+        "isBoss": false,
+        "x": 2100,
+        "y": 240,
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Hang Meiro                Bản đồ · ID 35",
+    "neighbors": [
+      34,
+      66
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1860,
+        "y": 72
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 672
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1860,
+        "y": 312
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 672
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 732,
+        "y": 528,
+        "count": 1
+      },
+      {
+        "id": 32,
+        "name": "Bọ hung",
+        "level": 32,
+        "isBoss": false,
+        "x": 1284,
+        "y": 528,
+        "count": 22
+      },
+      {
+        "id": 33,
+        "name": "Xương khô",
+        "level": 33,
+        "isBoss": false,
+        "x": 900,
+        "y": 96,
+        "count": 73
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Đồng Kisei                Bản đồ · ID 36",
+    "neighbors": [
+      24,
+      37
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2340,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 372,
+        "y": 336
+      }
+    ],
+    "mobs": [
+      {
+        "id": 139,
+        "name": "Hỏa ngưu vương",
+        "level": 75,
+        "isBoss": true,
+        "x": 1476,
+        "y": 264,
+        "count": 1
+      },
+      {
+        "id": 132,
+        "name": "Địa lam thụ",
+        "level": 74,
+        "isBoss": false,
+        "x": 396,
+        "y": 360,
+        "count": 62
+      },
+      {
+        "id": 135,
+        "name": "Hắc nhãn oa",
+        "level": 77,
+        "isBoss": false,
+        "x": 180,
+        "y": 384,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Núi Hashigoto                Bản đồ · ID 37",
+    "neighbors": [
+      36
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 648
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1884,
+        "y": 600
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 948,
+        "y": 312
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 180,
+        "y": 576
+      }
+    ],
+    "mobs": [
+      {
+        "id": 134,
+        "name": "Huyền nhãn phong",
+        "level": 84,
+        "isBoss": false,
+        "x": 204,
+        "y": 600,
+        "count": 81
+      },
+      {
+        "id": 137,
+        "name": "Độc nhãn quỷ",
+        "level": 88,
+        "isBoss": false,
+        "x": 1308,
+        "y": 480,
+        "count": 40
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Làng Chakumi                Bản đồ · ID 38",
+    "neighbors": [
+      67,
+      68
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 1620,
+        "y": 288
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1020,
+        "y": 312
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 828,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 348,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1188,
+        "y": 192
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 900,
+        "y": 312
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 156,
+        "y": 192
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 564,
+        "y": 336
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1380,
+        "y": 240
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1740,
+        "y": 288
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 708,
+        "y": 144
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 972,
+        "y": 192
+      },
+      {
+        "id": 20,
+        "name": "Soba",
+        "x": 252,
+        "y": 192
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 780,
+        "y": 312
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 1836,
+        "y": 288
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 372,
+        "y": 336
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 1500,
+        "y": 240,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Sông băng Yamato                Bản đồ · ID 39",
+    "neighbors": [
+      40,
+      46,
+      72
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2676,
+        "y": 288
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1908,
+        "y": 72
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 180,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 1044,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 5,
+        "name": "Rùa vàng",
+        "level": 10,
+        "isBoss": false,
+        "x": 1500,
+        "y": 312,
+        "count": 5
+      },
+      {
+        "id": 6,
+        "name": "Nhện đốm",
+        "level": 11,
+        "isBoss": false,
+        "x": 1524,
+        "y": 240,
+        "count": 9
+      },
+      {
+        "id": 7,
+        "name": "Quỷ 1 mắt",
+        "level": 12,
+        "isBoss": false,
+        "x": 444,
+        "y": 240,
+        "count": 8
+      },
+      {
+        "id": 12,
+        "name": "Cóc lục",
+        "level": 12,
+        "isBoss": false,
+        "x": 396,
+        "y": 312,
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Cánh đồng Hiya                Bản đồ · ID 40",
+    "neighbors": [
+      39,
+      41,
+      65
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1500,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 3012,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 900,
+        "y": 288
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 2604,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 1164,
+        "y": 336,
+        "count": 1
+      },
+      {
+        "id": 15,
+        "name": "Ốc đá",
+        "level": 15,
+        "isBoss": false,
+        "x": 228,
+        "y": 288,
+        "count": 18
+      },
+      {
+        "id": 17,
+        "name": "Kiếm quỷ",
+        "level": 17,
+        "isBoss": false,
+        "x": 2508,
+        "y": 96,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Khu đá đỏ Akai                Bản đồ · ID 41",
+    "neighbors": [
+      40,
+      42,
+      43
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1956,
+        "y": 528
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1692,
+        "y": 504
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 1428,
+        "y": 552
+      }
+    ],
+    "mobs": [
+      {
+        "id": 116,
+        "name": "Samurai chiến tướng",
+        "level": 65,
+        "isBoss": true,
+        "x": 1020,
+        "y": 336,
+        "count": 1
+      },
+      {
+        "id": 51,
+        "name": "Mada",
+        "level": 51,
+        "isBoss": false,
+        "x": 396,
+        "y": 288,
+        "count": 61
+      },
+      {
+        "id": 52,
+        "name": "Mada con",
+        "level": 52,
+        "isBoss": false,
+        "x": 1236,
+        "y": 336,
+        "count": 58
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Khu đá đỏ Aiko                Bản đồ · ID 42",
+    "neighbors": [
+      41,
+      62
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 900,
+        "y": 912
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 708,
+        "y": 816
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 852,
+        "y": 816
+      }
+    ],
+    "mobs": [
+      {
+        "id": 53,
+        "name": "Nấm độc",
+        "level": 53,
+        "isBoss": false,
+        "x": 780,
+        "y": 816,
+        "count": 39
+      },
+      {
+        "id": 55,
+        "name": "Kappa",
+        "level": 55,
+        "isBoss": false,
+        "x": 492,
+        "y": 912,
+        "count": 37
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Làng Echigo                Bản đồ · ID 43",
+    "neighbors": [
+      41,
+      44
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 2388,
+        "y": 408
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1596,
+        "y": 240
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 1596,
+        "y": 144
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2172,
+        "y": 312
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 396,
+        "y": 408
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 636,
+        "y": 384
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 180,
+        "y": 240
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 804,
+        "y": 192
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1380,
+        "y": 456
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1980,
+        "y": 336
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 2508,
+        "y": 384
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 1596,
+        "y": 408
+      },
+      {
+        "id": 21,
+        "name": "Sunoo",
+        "x": 1140,
+        "y": 336
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 636,
+        "y": 288
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 180,
+        "y": 432
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 2580,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 492,
+        "y": 456,
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Đỉnh Okama                Bản đồ · ID 44",
+    "neighbors": [
+      43,
+      45
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 672
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1524,
+        "y": 480
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 924,
+        "y": 600
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 1308,
+        "y": 168
+      }
+    ],
+    "mobs": [
+      {
+        "id": 114,
+        "name": "Thần thố",
+        "level": 55,
+        "isBoss": true,
+        "x": 924,
+        "y": 648,
+        "count": 1
+      },
+      {
+        "id": 160,
+        "name": "Bí ngô đại đầu quỷ",
+        "level": 60,
+        "isBoss": true,
+        "x": 636,
+        "y": 672,
+        "count": 1
+      },
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 612,
+        "y": 672,
+        "count": 1
+      },
+      {
+        "id": 58,
+        "name": "Bọ xanh",
+        "level": 58,
+        "isBoss": false,
+        "x": 204,
+        "y": 648,
+        "count": 45
+      },
+      {
+        "id": 59,
+        "name": "Sên",
+        "level": 59,
+        "isBoss": false,
+        "x": 924,
+        "y": 600,
+        "count": 35
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Hang núi Kurai                Bản đồ · ID 45",
+    "neighbors": [
+      44,
+      53
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1164,
+        "y": 816
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 96
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1044,
+        "y": 816
+      }
+    ],
+    "mobs": [
+      {
+        "id": 116,
+        "name": "Samurai chiến tướng",
+        "level": 65,
+        "isBoss": true,
+        "x": 1044,
+        "y": 672,
+        "count": 1
+      },
+      {
+        "id": 66,
+        "name": "Hoa ăn thịt",
+        "level": 66,
+        "isBoss": false,
+        "x": 180,
+        "y": 360,
+        "count": 24
+      },
+      {
+        "id": 67,
+        "name": "Xương mắt đỏ",
+        "level": 67,
+        "isBoss": false,
+        "x": 156,
+        "y": 96,
+        "count": 49
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Hồ Stuki                Bản đồ · ID 46",
+    "neighbors": [
+      39,
+      47,
+      63
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 180,
+        "y": 72
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1236,
+        "y": 432
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1380,
+        "y": 360
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 1404,
+        "y": 456
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 1092,
+        "y": 672,
+        "count": 1
+      },
+      {
+        "id": 7,
+        "name": "Quỷ 1 mắt",
+        "level": 12,
+        "isBoss": false,
+        "x": 636,
+        "y": 600,
+        "count": 18
+      },
+      {
+        "id": 12,
+        "name": "Cóc lục",
+        "level": 12,
+        "isBoss": false,
+        "x": 1116,
+        "y": 672,
+        "count": 6
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Hẻm núi Takana                Bản đồ · ID 47",
+    "neighbors": [
+      46,
+      48
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 132,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2340,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1116,
+        "y": 408
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 300,
+        "y": 192
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 156,
+        "y": 120
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 1452,
+        "y": 408,
+        "count": 1
+      },
+      {
+        "id": 24,
+        "name": "Rắn lục",
+        "level": 24,
+        "isBoss": false,
+        "x": 1092,
+        "y": 96,
+        "count": 36
+      },
+      {
+        "id": 25,
+        "name": "Ốc bưu",
+        "level": 25,
+        "isBoss": false,
+        "x": 444,
+        "y": 456,
+        "count": 26
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Làng Oshin                Bản đồ · ID 48",
+    "neighbors": [
+      47,
+      50
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 2052,
+        "y": 384
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1284,
+        "y": 240
+      },
+      {
+        "id": 6,
+        "name": "Kenshinto",
+        "x": 1260,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2172,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 228,
+        "y": 408
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 396,
+        "y": 264
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 2340,
+        "y": 456
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1884,
+        "y": 456
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 1428,
+        "y": 360
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 708,
+        "y": 168
+      },
+      {
+        "id": 31,
+        "name": "Lồng đèn",
+        "x": 156,
+        "y": 432
+      },
+      {
+        "id": 23,
+        "name": "Matsurugi",
+        "x": 1020,
+        "y": 264
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 780,
+        "y": 264
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 108,
+        "y": 432
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 2412,
+        "y": 456
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 732,
+        "y": 456,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Đền Amaterasu                Bản đồ · ID 49",
+    "neighbors": [
+      50,
+      51
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 480
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2316,
+        "y": 456
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 996,
+        "y": 504
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 900,
+        "y": 408
+      }
+    ],
+    "mobs": [
+      {
+        "id": 28,
+        "name": "Muỗi vằn",
+        "level": 28,
+        "isBoss": false,
+        "x": 1812,
+        "y": 384,
+        "count": 8
+      },
+      {
+        "id": 29,
+        "name": "Doeto",
+        "level": 29,
+        "isBoss": false,
+        "x": 420,
+        "y": 384,
+        "count": 17
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Rừng Kanashii                Bản đồ · ID 50",
+    "neighbors": [
+      48,
+      49
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 480
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2148,
+        "y": 432
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 432
+      }
+    ],
+    "mobs": [
+      {
+        "id": 160,
+        "name": "Bí ngô đại đầu quỷ",
+        "level": 60,
+        "isBoss": true,
+        "x": 204,
+        "y": 432,
+        "count": 1
+      },
+      {
+        "id": 26,
+        "name": "Khỉ",
+        "level": 26,
+        "isBoss": false,
+        "x": 420,
+        "y": 360,
+        "count": 30
+      },
+      {
+        "id": 27,
+        "name": "Châu chấu",
+        "level": 27,
+        "isBoss": false,
+        "x": 1164,
+        "y": 192,
+        "count": 15
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Rừng Toge                Bản đồ · ID 51",
+    "neighbors": [
+      49,
+      52
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1620,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 120
+      }
+    ],
+    "mobs": [
+      {
+        "id": 30,
+        "name": "Quỷ băng",
+        "level": 30,
+        "isBoss": false,
+        "x": 180,
+        "y": 288,
+        "count": 11
+      },
+      {
+        "id": 32,
+        "name": "Bọ hung",
+        "level": 32,
+        "isBoss": false,
+        "x": 1260,
+        "y": 264,
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Rừng Kappa                Bản đồ · ID 52",
+    "neighbors": [
+      51,
+      64
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2844,
+        "y": 312
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 156,
+        "y": 432
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 780,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 35,
+        "name": "Cua biển",
+        "level": 35,
+        "isBoss": false,
+        "x": 156,
+        "y": 432,
+        "count": 39
+      },
+      {
+        "id": 38,
+        "name": "Dơi vàng",
+        "level": 38,
+        "isBoss": false,
+        "x": 1692,
+        "y": 408,
+        "count": 24
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Động Tamatamo                Bản đồ · ID 53",
+    "neighbors": [
+      45,
+      54
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1140,
+        "y": 1032
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 468,
+        "y": 1056
+      }
+    ],
+    "mobs": [
+      {
+        "id": 66,
+        "name": "Hoa ăn thịt",
+        "level": 66,
+        "isBoss": false,
+        "x": 1092,
+        "y": 384,
+        "count": 13
+      },
+      {
+        "id": 67,
+        "name": "Xương mắt đỏ",
+        "level": 67,
+        "isBoss": false,
+        "x": 156,
+        "y": 144,
+        "count": 22
+      },
+      {
+        "id": 68,
+        "name": "Ong lửa",
+        "level": 68,
+        "isBoss": false,
+        "x": 636,
+        "y": 600,
+        "count": 77
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Đền Harumoto                Bản đồ · ID 54",
+    "neighbors": [
+      53,
+      55
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2316,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 132,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 139,
+        "name": "Hỏa ngưu vương",
+        "level": 75,
+        "isBoss": true,
+        "x": 516,
+        "y": 192,
+        "count": 1
+      },
+      {
+        "id": 130,
+        "name": "Lam tinh thử",
+        "level": 80,
+        "isBoss": false,
+        "x": 132,
+        "y": 264,
+        "count": 55
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Phong ấn Ounio                Bản đồ · ID 55",
+    "neighbors": [
+      54
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 444,
+        "y": 1296
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 36,
+        "y": 192
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 420,
+        "y": 1368
+      }
+    ],
+    "mobs": [
+      {
+        "id": 136,
+        "name": "Khô lâu tướng",
+        "level": 92,
+        "isBoss": false,
+        "x": 348,
+        "y": 1344,
+        "count": 71
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Nhà thi đấu Ookaza                Bản đồ · ID 56",
+    "neighbors": [],
+    "npcs": [
+      {
+        "id": 10,
+        "name": "Thầy Ookamesama",
+        "x": 900,
+        "y": 240
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 57,
+    "name": "Sân sau Miếu Oboko                Bản đồ · ID 57",
+    "neighbors": [
+      12,
+      13
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 264
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 564,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 31,
+        "name": "Quỷ hoa",
+        "level": 31,
+        "isBoss": false,
+        "x": 444,
+        "y": 264,
+        "count": 4
+      },
+      {
+        "id": 32,
+        "name": "Bọ hung",
+        "level": 32,
+        "isBoss": false,
+        "x": 492,
+        "y": 144,
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Sân sau đền Orochi                Bản đồ · ID 58",
+    "neighbors": [
+      19
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 36,
+        "y": 192
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 588,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 131,
+        "name": "Giao long tướng",
+        "level": 96,
+        "isBoss": false,
+        "x": 108,
+        "y": 264,
+        "count": 34
+      },
+      {
+        "id": 133,
+        "name": "Thằn lằn đất",
+        "level": 100,
+        "isBoss": false,
+        "x": 780,
+        "y": 144,
+        "count": 26
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Mũi Hone                Bản đồ · ID 59",
+    "neighbors": [
+      24,
+      68
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1380,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 216
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 540,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 116,
+        "name": "Samurai chiến tướng",
+        "level": 65,
+        "isBoss": true,
+        "x": 996,
+        "y": 288,
+        "count": 1
+      },
+      {
+        "id": 63,
+        "name": "Xác mù",
+        "level": 63,
+        "isBoss": false,
+        "x": 132,
+        "y": 264,
+        "count": 13
+      },
+      {
+        "id": 64,
+        "name": "Ốc gai",
+        "level": 64,
+        "isBoss": false,
+        "x": 972,
+        "y": 216,
+        "count": 19
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Cửa hang Aka                Bản đồ · ID 60",
+    "neighbors": [
+      28,
+      29
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 192
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 396,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 10,
+        "name": "Ong vàng",
+        "level": 10,
+        "isBoss": false,
+        "x": 372,
+        "y": 240,
+        "count": 2
+      },
+      {
+        "id": 6,
+        "name": "Nhện đốm",
+        "level": 11,
+        "isBoss": false,
+        "x": 108,
+        "y": 312,
+        "count": 4
+      },
+      {
+        "id": 11,
+        "name": "Cánh cam",
+        "level": 11,
+        "isBoss": false,
+        "x": 180,
+        "y": 216,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Cửa biển Kawaguchi                Bản đồ · ID 61",
+    "neighbors": [
+      32,
+      33
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1140,
+        "y": 240
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 25,
+        "name": "Ốc bưu",
+        "level": 25,
+        "isBoss": false,
+        "x": 612,
+        "y": 264,
+        "count": 11
+      },
+      {
+        "id": 26,
+        "name": "Khỉ",
+        "level": 26,
+        "isBoss": false,
+        "x": 396,
+        "y": 216,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Hang Chi                Bản đồ · ID 62",
+    "neighbors": [
+      42
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1020,
+        "y": 288
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 924,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 56,
+        "name": "Omalai",
+        "level": 56,
+        "isBoss": false,
+        "x": 588,
+        "y": 72,
+        "count": 23
+      },
+      {
+        "id": 57,
+        "name": "Oan hồn",
+        "level": 57,
+        "isBoss": false,
+        "x": 444,
+        "y": 192,
+        "count": 19
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Hang Ha                Bản đồ · ID 63",
+    "neighbors": [
+      46
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 900,
+        "y": 144
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 1020,
+        "y": 168
+      },
+      {
+        "id": 35,
+        "name": "Ông già Noel",
+        "x": 372,
+        "y": 120
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 756,
+        "y": 264,
+        "count": 1
+      },
+      {
+        "id": 23,
+        "name": "Bò cạp đá",
+        "level": 23,
+        "isBoss": false,
+        "x": 1092,
+        "y": 144,
+        "count": 19
+      },
+      {
+        "id": 28,
+        "name": "Muỗi vằn",
+        "level": 28,
+        "isBoss": false,
+        "x": 1716,
+        "y": 288,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Hang Kugyou                Bản đồ · ID 64",
+    "neighbors": [
+      52
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 612,
+        "y": 120
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 36,
+        "y": 864
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 60,
+        "y": 888
+      }
+    ],
+    "mobs": [
+      {
+        "id": 114,
+        "name": "Thần thố",
+        "level": 55,
+        "isBoss": true,
+        "x": 276,
+        "y": 912,
+        "count": 1
+      },
+      {
+        "id": 39,
+        "name": "Heo vòi",
+        "level": 39,
+        "isBoss": false,
+        "x": 132,
+        "y": 912,
+        "count": 25
+      },
+      {
+        "id": 40,
+        "name": "Quỷ đầu lâu",
+        "level": 40,
+        "isBoss": false,
+        "x": 108,
+        "y": 816,
+        "count": 36
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Mũi Nuranura                Bản đồ · ID 65",
+    "neighbors": [
+      40
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 516,
+        "y": 96
+      },
+      {
+        "id": 16,
+        "name": "Nao",
+        "x": 468,
+        "y": 96
+      }
+    ],
+    "mobs": [
+      {
+        "id": 165,
+        "name": "Băng Vương",
+        "level": 60,
+        "isBoss": true,
+        "x": 276,
+        "y": 312,
+        "count": 1
+      },
+      {
+        "id": 17,
+        "name": "Kiếm quỷ",
+        "level": 17,
+        "isBoss": false,
+        "x": 324,
+        "y": 312,
+        "count": 3
+      },
+      {
+        "id": 19,
+        "name": "Chuồn chuồn",
+        "level": 19,
+        "isBoss": false,
+        "x": 108,
+        "y": 288,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Khe núi Chorochoro                Bản đồ · ID 66",
+    "neighbors": [
+      35,
+      67
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1500,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 828,
+        "y": 480
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 756,
+        "y": 288
+      }
+    ],
+    "mobs": [
+      {
+        "id": 34,
+        "name": "Rùa tai xanh",
+        "level": 34,
+        "isBoss": false,
+        "x": 60,
+        "y": 480,
+        "count": 8
+      },
+      {
+        "id": 36,
+        "name": "Ma 1 mắt",
+        "level": 36,
+        "isBoss": false,
+        "x": 1164,
+        "y": 216,
+        "count": 25
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Núi Ontake                Bản đồ · ID 67",
+    "neighbors": [
+      38,
+      66
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 192
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 636,
+        "y": 816
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 276,
+        "y": 768
+      }
+    ],
+    "mobs": [
+      {
+        "id": 114,
+        "name": "Thần thố",
+        "level": 55,
+        "isBoss": true,
+        "x": 540,
+        "y": 864,
+        "count": 1
+      },
+      {
+        "id": 45,
+        "name": "Mực",
+        "level": 45,
+        "isBoss": false,
+        "x": 108,
+        "y": 936,
+        "count": 9
+      },
+      {
+        "id": 46,
+        "name": "Nắp ấm bùn",
+        "level": 46,
+        "isBoss": false,
+        "x": 156,
+        "y": 816,
+        "count": 36
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Núi Anzen                Bản đồ · ID 68",
+    "neighbors": [
+      38,
+      59
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 648
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1236,
+        "y": 408
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 492,
+        "y": 552
+      }
+    ],
+    "mobs": [
+      {
+        "id": 115,
+        "name": "Xích phiến thiên long",
+        "level": 45,
+        "isBoss": true,
+        "x": 660,
+        "y": 360,
+        "count": 1
+      },
+      {
+        "id": 160,
+        "name": "Bí ngô đại đầu quỷ",
+        "level": 60,
+        "isBoss": true,
+        "x": 636,
+        "y": 648,
+        "count": 1
+      },
+      {
+        "id": 48,
+        "name": "Rắn tía",
+        "level": 48,
+        "isBoss": false,
+        "x": 156,
+        "y": 600,
+        "count": 18
+      },
+      {
+        "id": 49,
+        "name": "Quỷ mọi",
+        "level": 49,
+        "isBoss": false,
+        "x": 564,
+        "y": 648,
+        "count": 24
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Vách Ainodake                Bản đồ · ID 69",
+    "neighbors": [
+      23,
+      70
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 132,
+        "y": 48
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1356,
+        "y": 216
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 204,
+        "y": 384
+      }
+    ],
+    "mobs": [
+      {
+        "id": 1,
+        "name": "Ốc sên",
+        "level": 3,
+        "isBoss": false,
+        "x": 372,
+        "y": 432,
+        "count": 7
+      },
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 636,
+        "y": 456,
+        "count": 6
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 444,
+        "y": 288,
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Thung lũng chết                Bản đồ · ID 70",
+    "neighbors": [
+      69,
+      71
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1332,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 528
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 156,
+        "y": 552
+      }
+    ],
+    "mobs": [
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 180,
+        "y": 552,
+        "count": 2
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 204,
+        "y": 384,
+        "count": 13
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 300,
+        "y": 504,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Rừng già                Bản đồ · ID 71",
+    "neighbors": [
+      70,
+      72
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 444,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1620,
+        "y": 432
+      },
+      {
+        "id": 34,
+        "name": "Lồng đèn",
+        "x": 852,
+        "y": 432
+      }
+    ],
+    "mobs": [
+      {
+        "id": 141,
+        "name": "Hỏa Kỳ Lân",
+        "level": 55,
+        "isBoss": true,
+        "x": 996,
+        "y": 408,
+        "count": 1
+      },
+      {
+        "id": 2,
+        "name": "Cóc xanh",
+        "level": 5,
+        "isBoss": false,
+        "x": 1500,
+        "y": 456,
+        "count": 1
+      },
+      {
+        "id": 3,
+        "name": "Nhím đá",
+        "level": 6,
+        "isBoss": false,
+        "x": 300,
+        "y": 192,
+        "count": 7
+      },
+      {
+        "id": 4,
+        "name": "Thỏ xám",
+        "level": 8,
+        "isBoss": false,
+        "x": 612,
+        "y": 432,
+        "count": 9
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Trường Ookaza                Bản đồ · ID 72",
+    "neighbors": [
+      39,
+      71
+    ],
+    "npcs": [
+      {
+        "id": 2,
+        "name": "Ameji",
+        "x": 420,
+        "y": 216
+      },
+      {
+        "id": 42,
+        "name": "Em bé",
+        "x": 1850,
+        "y": 672
+      },
+      {
+        "id": 1,
+        "name": "Furoya",
+        "x": 1140,
+        "y": 672
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 1884,
+        "y": 384
+      },
+      {
+        "id": 41,
+        "name": "Hoa mai",
+        "x": 990,
+        "y": 672
+      },
+      {
+        "id": 32,
+        "name": "Kagai",
+        "x": 516,
+        "y": 672
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 1356,
+        "y": 672
+      },
+      {
+        "id": 0,
+        "name": "Kanata",
+        "x": 852,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1548,
+        "y": 216
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 432
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1812,
+        "y": 672
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 1308,
+        "y": 216
+      },
+      {
+        "id": 24,
+        "name": "Okanechan",
+        "x": 1428,
+        "y": 216
+      },
+      {
+        "id": 30,
+        "name": "Rakkii",
+        "x": 1476,
+        "y": 672
+      },
+      {
+        "id": 25,
+        "name": "Rikudou",
+        "x": 396,
+        "y": 672
+      },
+      {
+        "id": 28,
+        "name": "Shinwa",
+        "x": 1188,
+        "y": 552
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 1332,
+        "y": 552
+      },
+      {
+        "id": 10,
+        "name": "Thầy Ookamesama",
+        "x": 852,
+        "y": 648
+      },
+      {
+        "id": 33,
+        "name": "Tiên nữ",
+        "x": 1500,
+        "y": 552
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 1668,
+        "y": 672
+      },
+      {
+        "id": 8,
+        "name": "Umayaki",
+        "x": 420,
+        "y": 432
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 228,
+        "y": 432,
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Nhà thi đấu Hirosaki                Bản đồ · ID 73",
+    "neighbors": [],
+    "npcs": [
+      {
+        "id": 9,
+        "name": "Cô Toyotomi",
+        "x": 1000,
+        "y": 240
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 74,
+    "name": "Hang Inoshishi                Bản đồ · ID 74",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 69,
+        "name": "Heo rừng",
+        "level": 30,
+        "isBoss": false,
+        "x": 270,
+        "y": 264,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Đấu trường cấp 10                Bản đồ · ID 75",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 76,
+    "name": "Đấu trường cấp 20                Bản đồ · ID 76",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 77,
+    "name": "Đấu trường cấp 30                Bản đồ · ID 77",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 78,
+    "name": "Địa đạo Chikatoya                Bản đồ · ID 78",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 35,
+        "name": "Cua biển",
+        "level": 35,
+        "isBoss": false,
+        "x": 98,
+        "y": 96,
+        "count": 6
+      },
+      {
+        "id": 71,
+        "name": "Heo mọi",
+        "level": 35,
+        "isBoss": false,
+        "x": 423,
+        "y": 768,
+        "count": 1
+      },
+      {
+        "id": 36,
+        "name": "Ma 1 mắt",
+        "level": 36,
+        "isBoss": false,
+        "x": 535,
+        "y": 264,
+        "count": 8
+      },
+      {
+        "id": 37,
+        "name": "Rết tinh",
+        "level": 37,
+        "isBoss": false,
+        "x": 60,
+        "y": 432,
+        "count": 19
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Đấu trường cấp 40                Bản đồ · ID 79",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 80,
+    "name": "Cửa Chờ                Bản đồ · ID 80",
+    "neighbors": [
+      81,
+      82,
+      83
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 214,
+        "y": 288
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 81,
+    "name": "Cửa Siêu Tốc                Bản đồ · ID 81",
+    "neighbors": [
+      80,
+      84
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 95,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 80,
+        "name": "Dù lêu lêu",
+        "level": 100,
+        "isBoss": false,
+        "x": 836,
+        "y": 240,
+        "count": 24
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Cửa Né Tránh                Bản đồ · ID 82",
+    "neighbors": [
+      80,
+      85
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 101,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 77,
+        "name": "Ong tà ác",
+        "level": 100,
+        "isBoss": false,
+        "x": 100,
+        "y": 265,
+        "count": 14
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Cửa Phản Đòn                Bản đồ · ID 83",
+    "neighbors": [
+      80,
+      86
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 729,
+        "y": 72
+      }
+    ],
+    "mobs": [
+      {
+        "id": 76,
+        "name": "Quỷ mộc",
+        "level": 100,
+        "isBoss": false,
+        "x": 123,
+        "y": 96,
+        "count": 28
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Cửa Hỏa                Bản đồ · ID 84",
+    "neighbors": [
+      81,
+      87
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 35,
+        "y": 288
+      }
+    ],
+    "mobs": [
+      {
+        "id": 72,
+        "name": "Lửa ma",
+        "level": 100,
+        "isBoss": false,
+        "x": 555,
+        "y": 168,
+        "count": 24
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Cửa Phong                Bản đồ · ID 85",
+    "neighbors": [
+      82,
+      88
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 507,
+        "y": 522
+      }
+    ],
+    "mobs": [
+      {
+        "id": 74,
+        "name": "Dơi đầu lâu",
+        "level": 100,
+        "isBoss": false,
+        "x": 365,
+        "y": 72,
+        "count": 36
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Cửa Băng                Bản đồ · ID 86",
+    "neighbors": [
+      83,
+      89
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 637,
+        "y": 240
+      }
+    ],
+    "mobs": [
+      {
+        "id": 79,
+        "name": "Mặt nạ sắt",
+        "level": 130,
+        "isBoss": false,
+        "x": 45,
+        "y": 384,
+        "count": 24
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Cửa Sa Mạc                Bản đồ · ID 87",
+    "neighbors": [
+      84,
+      90
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 60,
+        "y": 192
+      }
+    ],
+    "mobs": [
+      {
+        "id": 73,
+        "name": "Tử thần",
+        "level": 100,
+        "isBoss": false,
+        "x": 645,
+        "y": 192,
+        "count": 11
+      },
+      {
+        "id": 81,
+        "name": "Lam thảo",
+        "level": 130,
+        "isBoss": false,
+        "x": 285,
+        "y": 216,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Cửa Đồi Núi                Bản đồ · ID 88",
+    "neighbors": [
+      85,
+      90
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 497,
+        "y": 672
+      }
+    ],
+    "mobs": [
+      {
+        "id": 78,
+        "name": "Vẹt đỏ",
+        "level": 100,
+        "isBoss": false,
+        "x": 60,
+        "y": 168,
+        "count": 27
+      },
+      {
+        "id": 81,
+        "name": "Lam thảo",
+        "level": 130,
+        "isBoss": false,
+        "x": 225,
+        "y": 696,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Cửa Đầm Lầy                Bản đồ · ID 89",
+    "neighbors": [
+      86,
+      90
+    ],
+    "npcs": [
+      {
+        "id": 27,
+        "name": "Trụ cơ quan",
+        "x": 818,
+        "y": 216
+      }
+    ],
+    "mobs": [
+      {
+        "id": 75,
+        "name": "Bạo ngư",
+        "level": 130,
+        "isBoss": false,
+        "x": 111,
+        "y": 312,
+        "count": 14
+      },
+      {
+        "id": 81,
+        "name": "Lam thảo",
+        "level": 130,
+        "isBoss": false,
+        "x": 560,
+        "y": 288,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Cửa Bùa Chú                Bản đồ · ID 90",
+    "neighbors": [
+      87,
+      88,
+      89
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 82,
+        "name": "Bạo quân",
+        "level": 100,
+        "isBoss": false,
+        "x": 589,
+        "y": 312,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Động bàn tơ                Bản đồ · ID 91",
+    "neighbors": [
+      92
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 84,
+        "name": "Nhện hút máu",
+        "level": 35,
+        "isBoss": false,
+        "x": 156,
+        "y": 216,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Hang dơi                Bản đồ · ID 92",
+    "neighbors": [
+      91,
+      93
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 83,
+        "name": "Dơi thủ hộ",
+        "level": 35,
+        "isBoss": false,
+        "x": 180,
+        "y": 240,
+        "count": 25
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Hang thủ lĩnh                Bản đồ · ID 93",
+    "neighbors": [
+      92
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 88,
+        "name": "Ninja hắc ám",
+        "level": 39,
+        "isBoss": false,
+        "x": 684,
+        "y": 144,
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Hang tổ ong                Bản đồ · ID 94",
+    "neighbors": [
+      95
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 85,
+        "name": "Ong đất",
+        "level": 45,
+        "isBoss": false,
+        "x": 180,
+        "y": 360,
+        "count": 30
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Động bọ ngựa                Bản đồ · ID 95",
+    "neighbors": [
+      94,
+      96
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 86,
+        "name": "Bọ ngựa ma",
+        "level": 45,
+        "isBoss": false,
+        "x": 84,
+        "y": 96,
+        "count": 41
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Hang kỳ đà                Bản đồ · ID 96",
+    "neighbors": [
+      95,
+      97
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 87,
+        "name": "Kỳ đà núi",
+        "level": 45,
+        "isBoss": false,
+        "x": 108,
+        "y": 120,
+        "count": 51
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Thiên Vương Động                Bản đồ · ID 97",
+    "neighbors": [
+      96
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 85,
+        "name": "Ong đất",
+        "level": 45,
+        "isBoss": false,
+        "x": 612,
+        "y": 384,
+        "count": 10
+      },
+      {
+        "id": 86,
+        "name": "Bọ ngựa ma",
+        "level": 45,
+        "isBoss": false,
+        "x": 468,
+        "y": 480,
+        "count": 9
+      },
+      {
+        "id": 87,
+        "name": "Kỳ đà núi",
+        "level": 45,
+        "isBoss": false,
+        "x": 252,
+        "y": 504,
+        "count": 9
+      },
+      {
+        "id": 89,
+        "name": "Thiên vương",
+        "level": 49,
+        "isBoss": false,
+        "x": 108,
+        "y": 672,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Căn cứ địa                Bản đồ · ID 98",
+    "neighbors": [
+      99
+    ],
+    "npcs": [
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 360,
+        "y": 312
+      },
+      {
+        "id": 25,
+        "name": "Rikudou",
+        "x": 144,
+        "y": 312
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 99,
+    "name": "Bạch đài                Bản đồ · ID 99",
+    "neighbors": [
+      98,
+      100,
+      101,
+      102
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 97,
+        "name": "Vẹt thủ hộ",
+        "level": 0,
+        "isBoss": false,
+        "x": 420,
+        "y": 264,
+        "count": 13
+      },
+      {
+        "id": 98,
+        "name": "Bạch Long trụ",
+        "level": 0,
+        "isBoss": false,
+        "x": 180,
+        "y": 216,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Hành lang giữa                Bản đồ · ID 100",
+    "neighbors": [
+      99,
+      103
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 248,
+        "y": 96
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 875,
+        "y": 72
+      }
+    ],
+    "mobs": [
+      {
+        "id": 92,
+        "name": "Quỷ tóc đỏ",
+        "level": 0,
+        "isBoss": false,
+        "x": 852,
+        "y": 120,
+        "count": 10
+      },
+      {
+        "id": 91,
+        "name": "Hắc bạch giả",
+        "level": 130,
+        "isBoss": false,
+        "x": 132,
+        "y": 264,
+        "count": 14
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Hành lang trên                Bản đồ · ID 101",
+    "neighbors": [
+      99,
+      103
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 674,
+        "y": 96
+      }
+    ],
+    "mobs": [
+      {
+        "id": 94,
+        "name": "Nhện tinh",
+        "level": 130,
+        "isBoss": false,
+        "x": 324,
+        "y": 288,
+        "count": 12
+      },
+      {
+        "id": 95,
+        "name": "Tử điệp",
+        "level": 130,
+        "isBoss": false,
+        "x": 948,
+        "y": 264,
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Hành lang dưới                Bản đồ · ID 102",
+    "neighbors": [
+      99,
+      103
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 566,
+        "y": 168
+      }
+    ],
+    "mobs": [
+      {
+        "id": 90,
+        "name": "Dơi xám",
+        "level": 0,
+        "isBoss": false,
+        "x": 756,
+        "y": 168,
+        "count": 8
+      },
+      {
+        "id": 93,
+        "name": "Nhím gai",
+        "level": 130,
+        "isBoss": false,
+        "x": 1044,
+        "y": 240,
+        "count": 12
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Hắc đài                Bản đồ · ID 103",
+    "neighbors": [
+      100,
+      101,
+      102,
+      104
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 99,
+        "name": "Hắc Long trụ",
+        "level": 0,
+        "isBoss": false,
+        "x": 900,
+        "y": 216,
+        "count": 1
+      },
+      {
+        "id": 96,
+        "name": "Ong tử sĩ",
+        "level": 130,
+        "isBoss": false,
+        "x": 468,
+        "y": 120,
+        "count": 13
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Cắn cứ địa                Bản đồ · ID 104",
+    "neighbors": [
+      103
+    ],
+    "npcs": [
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 360,
+        "y": 216
+      },
+      {
+        "id": 25,
+        "name": "Rikudou",
+        "x": 144,
+        "y": 216
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 105,
+    "name": "Tam hợp sơn động                Bản đồ · ID 105",
+    "neighbors": [
+      106,
+      107,
+      108
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 102,
+        "name": "Ốc anh vũ",
+        "level": 55,
+        "isBoss": false,
+        "x": 420,
+        "y": 408,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Long xà động                Bản đồ · ID 106",
+    "neighbors": [
+      105,
+      109
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 103,
+        "name": "Xích long xà",
+        "level": 55,
+        "isBoss": false,
+        "x": 108,
+        "y": 72,
+        "count": 76
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Hoàng xà động                Bản đồ · ID 107",
+    "neighbors": [
+      105,
+      109
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 101,
+        "name": "Lam hoàng xà",
+        "level": 55,
+        "isBoss": false,
+        "x": 276,
+        "y": 96,
+        "count": 78
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Xích trùng động                Bản đồ · ID 108",
+    "neighbors": [
+      105,
+      109
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 100,
+        "name": "Xích trùng",
+        "level": 55,
+        "isBoss": false,
+        "x": 1116,
+        "y": 264,
+        "count": 93
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Ngân lang động                Bản đồ · ID 109",
+    "neighbors": [
+      106,
+      107,
+      108
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 104,
+        "name": "Ngân lang",
+        "level": 55,
+        "isBoss": false,
+        "x": 276,
+        "y": 48,
+        "count": 70
+      },
+      {
+        "id": 105,
+        "name": "Ngân lang vương",
+        "level": 59,
+        "isBoss": false,
+        "x": 948,
+        "y": 480,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Khu báo danh                Bản đồ · ID 110",
+    "neighbors": [],
+    "npcs": [
+      {
+        "id": 0,
+        "name": "Kanata",
+        "x": 275,
+        "y": 264
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 111,
+    "name": "Lôi đài                Bản đồ · ID 111",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 112,
+    "name": "Thất thú ải                Bản đồ · ID 112",
+    "neighbors": [
+      113
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 106,
+        "name": "Ong cánh trắng",
+        "level": 130,
+        "isBoss": false,
+        "x": 137,
+        "y": 144,
+        "count": 48
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Khu vực chờ                Bản đồ · ID 113",
+    "neighbors": [
+      112
+    ],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 114,
+    "name": "Thạch không vực                Bản đồ · ID 114",
+    "neighbors": [
+      115
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 117,
+        "name": "Thiên long quỷ",
+        "level": 65,
+        "isBoss": false,
+        "x": 108,
+        "y": 672,
+        "count": 37
+      },
+      {
+        "id": 120,
+        "name": "Trùng tam sắc",
+        "level": 65,
+        "isBoss": false,
+        "x": 108,
+        "y": 528,
+        "count": 43
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Sinh tử vực                Bản đồ · ID 115",
+    "neighbors": [
+      114,
+      116
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 119,
+        "name": "Kền kền quỷ",
+        "level": 65,
+        "isBoss": false,
+        "x": 276,
+        "y": 336,
+        "count": 47
+      },
+      {
+        "id": 121,
+        "name": "Lam thạch thảo",
+        "level": 65,
+        "isBoss": false,
+        "x": 132,
+        "y": 264,
+        "count": 25
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Luân hồi kiếp                Bản đồ · ID 116",
+    "neighbors": [
+      115
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 118,
+        "name": "Địa ngư quỷ",
+        "level": 65,
+        "isBoss": false,
+        "x": 468,
+        "y": 72,
+        "count": 88
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Khu báo danh                Bản đồ · ID 117",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 118,
+    "name": "Báo danh gia tộc                Bản đồ · ID 118",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 119,
+    "name": "Báo danh gia tộc                Bản đồ · ID 119",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 120,
+    "name": "Sảnh 1                Bản đồ · ID 120",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 121,
+    "name": "Hành lang 1                Bản đồ · ID 121",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 122,
+    "name": "Hành lang 2                Bản đồ · ID 122",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 123,
+    "name": "Hành lang 3                Bản đồ · ID 123",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 124,
+    "name": "Sảnh 2                Bản đồ · ID 124",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 125,
+    "name": "Độc phong sơn                Bản đồ · ID 125",
+    "neighbors": [
+      126
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 127,
+        "name": "Độc phong",
+        "level": 75,
+        "isBoss": false,
+        "x": 156,
+        "y": 504,
+        "count": 67
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Địa trùng sơn                Bản đồ · ID 126",
+    "neighbors": [
+      125,
+      127
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 126,
+        "name": "Thiên mộng tằm",
+        "level": 75,
+        "isBoss": false,
+        "x": 156,
+        "y": 288,
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Mộc hỏa vực                Bản đồ · ID 127",
+    "neighbors": [
+      126,
+      128
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 123,
+        "name": "Tử mộc",
+        "level": 75,
+        "isBoss": false,
+        "x": 108,
+        "y": 336,
+        "count": 50
+      },
+      {
+        "id": 124,
+        "name": "Hỏa hồn",
+        "level": 75,
+        "isBoss": false,
+        "x": 132,
+        "y": 408,
+        "count": 21
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Sơn vương trại                Bản đồ · ID 128",
+    "neighbors": [
+      127
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 138,
+        "name": "Sơn vương",
+        "level": 75,
+        "isBoss": true,
+        "x": 756,
+        "y": 672,
+        "count": 2
+      },
+      {
+        "id": 125,
+        "name": "Thạch trùng",
+        "level": 75,
+        "isBoss": false,
+        "x": 156,
+        "y": 600,
+        "count": 65
+      },
+      {
+        "id": 128,
+        "name": "Thiên quân nghĩ",
+        "level": 75,
+        "isBoss": false,
+        "x": 948,
+        "y": 168,
+        "count": 39
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Lôi đài                Bản đồ · ID 129",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 130,
+    "name": "Kẹo chiến                Bản đồ · ID 130",
+    "neighbors": [
+      131,
+      132
+    ],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 131,
+    "name": "Kẹo trắng                Bản đồ · ID 131",
+    "neighbors": [
+      130
+    ],
+    "npcs": [
+      {
+        "id": 32,
+        "name": "Kagai",
+        "x": 144,
+        "y": 312
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 360,
+        "y": 312
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 132,
+    "name": "Kẹo đen                Bản đồ · ID 132",
+    "neighbors": [
+      130
+    ],
+    "npcs": [
+      {
+        "id": 32,
+        "name": "Kagai",
+        "x": 144,
+        "y": 216
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 360,
+        "y": 216
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 133,
+    "name": "Phòng chờ                Bản đồ · ID 133",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 134,
+    "name": "Núi Doragon                Bản đồ · ID 134",
+    "neighbors": [
+      138
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 161,
+        "name": "Tử Lôi Diệu Thiên Long",
+        "level": 0,
+        "isBoss": true,
+        "x": 540,
+        "y": 144,
+        "count": 1
+      },
+      {
+        "id": 151,
+        "name": "Địa tâm thử",
+        "level": 90,
+        "isBoss": false,
+        "x": 804,
+        "y": 528,
+        "count": 13
+      },
+      {
+        "id": 152,
+        "name": "Ong đầu quỷ",
+        "level": 90,
+        "isBoss": false,
+        "x": 396,
+        "y": 504,
+        "count": 20
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Rừng Majo                Bản đồ · ID 135",
+    "neighbors": [
+      138
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 163,
+        "name": "Phù thủy Bí Ngô",
+        "level": 0,
+        "isBoss": true,
+        "x": 132,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 146,
+        "name": "Bò cạp đất",
+        "level": 90,
+        "isBoss": false,
+        "x": 900,
+        "y": 288,
+        "count": 16
+      },
+      {
+        "id": 147,
+        "name": "Địa tinh quỷ",
+        "level": 90,
+        "isBoss": false,
+        "x": 1980,
+        "y": 240,
+        "count": 8
+      },
+      {
+        "id": 148,
+        "name": "Vô chi oa",
+        "level": 90,
+        "isBoss": false,
+        "x": 300,
+        "y": 312,
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Vực Yunikoon                Bản đồ · ID 136",
+    "neighbors": [
+      138
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 162,
+        "name": "Hỏa Kỳ Lân",
+        "level": 0,
+        "isBoss": true,
+        "x": 564,
+        "y": 144,
+        "count": 1
+      },
+      {
+        "id": 149,
+        "name": "Thực nhân hoa",
+        "level": 90,
+        "isBoss": false,
+        "x": 108,
+        "y": 312,
+        "count": 14
+      },
+      {
+        "id": 154,
+        "name": "Khô lâu thú",
+        "level": 90,
+        "isBoss": false,
+        "x": 852,
+        "y": 1056,
+        "count": 15
+      },
+      {
+        "id": 155,
+        "name": "Hắc ma",
+        "level": 90,
+        "isBoss": false,
+        "x": 324,
+        "y": 432,
+        "count": 17
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Động Kingu                Bản đồ · ID 137",
+    "neighbors": [
+      138
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 164,
+        "name": "Băng Đế",
+        "level": 0,
+        "isBoss": true,
+        "x": 2676,
+        "y": 408,
+        "count": 1
+      },
+      {
+        "id": 148,
+        "name": "Vô chi oa",
+        "level": 90,
+        "isBoss": false,
+        "x": 1428,
+        "y": 432,
+        "count": 4
+      },
+      {
+        "id": 156,
+        "name": "Nhím nanh trắng",
+        "level": 90,
+        "isBoss": false,
+        "x": 1212,
+        "y": 384,
+        "count": 9
+      },
+      {
+        "id": 157,
+        "name": "Gekkonidae",
+        "level": 90,
+        "isBoss": false,
+        "x": 1212,
+        "y": 216,
+        "count": 18
+      },
+      {
+        "id": 159,
+        "name": "Yêu hỏa",
+        "level": 90,
+        "isBoss": false,
+        "x": 732,
+        "y": 312,
+        "count": 15
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Làng Fearri                Bản đồ · ID 138",
+    "neighbors": [
+      134,
+      135,
+      136,
+      137
+    ],
+    "npcs": [
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 1140,
+        "y": 360
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 900,
+        "y": 360
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 396,
+        "y": 312
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 516,
+        "y": 312
+      },
+      {
+        "id": 7,
+        "name": "Umayaki",
+        "x": 780,
+        "y": 360
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 139,
+    "name": "Quỷ Sơn                Bản đồ · ID 139",
+    "neighbors": [
+      140
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 348,
+        "y": 792
+      }
+    ],
+    "mobs": [
+      {
+        "id": 184,
+        "name": "Quỷ bùn",
+        "level": 64,
+        "isBoss": false,
+        "x": 372,
+        "y": 912,
+        "count": 31
+      },
+      {
+        "id": 170,
+        "name": "Kền kền xám",
+        "level": 68,
+        "isBoss": false,
+        "x": 300,
+        "y": 216,
+        "count": 21
+      },
+      {
+        "id": 181,
+        "name": "Cá răng cưa",
+        "level": 85,
+        "isBoss": false,
+        "x": 252,
+        "y": 912,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Sơn Hải Vực                Bản đồ · ID 140",
+    "neighbors": [
+      139,
+      141
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 816
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1380,
+        "y": 336
+      }
+    ],
+    "mobs": [
+      {
+        "id": 169,
+        "name": "Thực hồn thảo",
+        "level": 74,
+        "isBoss": false,
+        "x": 84,
+        "y": 624,
+        "count": 15
+      },
+      {
+        "id": 178,
+        "name": "Sói xanh",
+        "level": 77,
+        "isBoss": false,
+        "x": 108,
+        "y": 432,
+        "count": 27
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Đoạn Sơn                Bản đồ · ID 141",
+    "neighbors": [
+      140,
+      142
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 168
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1068,
+        "y": 768
+      }
+    ],
+    "mobs": [
+      {
+        "id": 201,
+        "name": "Kền Kền Vương",
+        "level": 90,
+        "isBoss": true,
+        "x": 1308,
+        "y": 576,
+        "count": 1
+      },
+      {
+        "id": 202,
+        "name": "Kền kền nhất tộc",
+        "level": 0,
+        "isBoss": false,
+        "x": 1092,
+        "y": 600,
+        "count": 12
+      },
+      {
+        "id": 186,
+        "name": "Độc nhãn xà",
+        "level": 83,
+        "isBoss": false,
+        "x": 132,
+        "y": 168,
+        "count": 24
+      },
+      {
+        "id": 181,
+        "name": "Cá răng cưa",
+        "level": 85,
+        "isBoss": false,
+        "x": 1236,
+        "y": 912,
+        "count": 3
+      },
+      {
+        "id": 168,
+        "name": "Tử thần",
+        "level": 88,
+        "isBoss": false,
+        "x": 204,
+        "y": 840,
+        "count": 13
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Đảo Quỷ                Bản đồ · ID 142",
+    "neighbors": [
+      141,
+      143
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2076,
+        "y": 384
+      }
+    ],
+    "mobs": [
+      {
+        "id": 204,
+        "name": "U Minh Khuyển",
+        "level": 100,
+        "isBoss": true,
+        "x": 1164,
+        "y": 552,
+        "count": 1
+      },
+      {
+        "id": 181,
+        "name": "Cá răng cưa",
+        "level": 85,
+        "isBoss": false,
+        "x": 684,
+        "y": 624,
+        "count": 10
+      },
+      {
+        "id": 185,
+        "name": "Khô lâu tí hon",
+        "level": 92,
+        "isBoss": false,
+        "x": 84,
+        "y": 480,
+        "count": 12
+      },
+      {
+        "id": 177,
+        "name": "Bất diệt binh",
+        "level": 96,
+        "isBoss": false,
+        "x": 1068,
+        "y": 552,
+        "count": 19
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Sinh Tử Kiều                Bản đồ · ID 143",
+    "neighbors": [
+      142,
+      144
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 108,
+        "y": 336
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1620,
+        "y": 624
+      }
+    ],
+    "mobs": [
+      {
+        "id": 203,
+        "name": "Đại Lực Sĩ",
+        "level": 110,
+        "isBoss": true,
+        "x": 972,
+        "y": 696,
+        "count": 1
+      },
+      {
+        "id": 175,
+        "name": "Bạch diện yêu",
+        "level": 103,
+        "isBoss": false,
+        "x": 324,
+        "y": 264,
+        "count": 27
+      },
+      {
+        "id": 180,
+        "name": "Ma săn ninja",
+        "level": 107,
+        "isBoss": false,
+        "x": 876,
+        "y": 696,
+        "count": 27
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Nhân Duyên Lộ                Bản đồ · ID 144",
+    "neighbors": [
+      143,
+      145
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 264
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 2796,
+        "y": 360
+      }
+    ],
+    "mobs": [
+      {
+        "id": 182,
+        "name": "Cua mặt quỷ",
+        "level": 114,
+        "isBoss": false,
+        "x": 132,
+        "y": 480,
+        "count": 25
+      },
+      {
+        "id": 187,
+        "name": "Phong lôi thú",
+        "level": 117,
+        "isBoss": false,
+        "x": 1404,
+        "y": 264,
+        "count": 17
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Hoang Trấn                Bản đồ · ID 145",
+    "neighbors": [
+      144,
+      146
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 84,
+        "y": 312
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1812,
+        "y": 360
+      }
+    ],
+    "mobs": [
+      {
+        "id": 172,
+        "name": "Yêu trùng",
+        "level": 123,
+        "isBoss": false,
+        "x": 180,
+        "y": 288,
+        "count": 17
+      },
+      {
+        "id": 189,
+        "name": "Tiểu sơn thử",
+        "level": 126,
+        "isBoss": false,
+        "x": 708,
+        "y": 384,
+        "count": 11
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Mài Tâm Lộ                Bản đồ · ID 146",
+    "neighbors": [
+      145,
+      147
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1956,
+        "y": 408
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 60,
+        "y": 456
+      }
+    ],
+    "mobs": [
+      {
+        "id": 190,
+        "name": "Thi quỷ",
+        "level": 131,
+        "isBoss": false,
+        "x": 180,
+        "y": 456,
+        "count": 26
+      },
+      {
+        "id": 192,
+        "name": "Quỷ hầu viên",
+        "level": 137,
+        "isBoss": false,
+        "x": 540,
+        "y": 576,
+        "count": 14
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Bát Thụ Hoang Lâm                Bản đồ · ID 147",
+    "neighbors": [
+      146,
+      148
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 36,
+        "y": 456
+      }
+    ],
+    "mobs": [
+      {
+        "id": 188,
+        "name": "Bọ cánh tím",
+        "level": 142,
+        "isBoss": false,
+        "x": 180,
+        "y": 672,
+        "count": 30
+      },
+      {
+        "id": 197,
+        "name": "Độc thủy thú",
+        "level": 148,
+        "isBoss": false,
+        "x": 900,
+        "y": 288,
+        "count": 35
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Cửu Mộc Hoàng Kiều                Bản đồ · ID 148",
+    "neighbors": [
+      147
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 36,
+        "y": 552
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1716,
+        "y": 504
+      }
+    ],
+    "mobs": [
+      {
+        "id": 196,
+        "name": "Bạt sơn nghĩ",
+        "level": 153,
+        "isBoss": false,
+        "x": 84,
+        "y": 312,
+        "count": 24
+      },
+      {
+        "id": 173,
+        "name": "Thủy tộc",
+        "level": 159,
+        "isBoss": false,
+        "x": 180,
+        "y": 600,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Lôi đài                Bản đồ · ID 149",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 150,
+    "name": "Chiến trường Hirosaki                Bản đồ · ID 150",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 151,
+    "name": "Chiến trường Haruna                Bản đồ · ID 151",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 152,
+    "name": "Chiến trường Ookaza                Bản đồ · ID 152",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 153,
+    "name": "Khu vực giao lưu                Bản đồ · ID 153",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 154,
+    "name": "Phòng chờ Hirosaki                Bản đồ · ID 154",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 155,
+    "name": "Phòng chờ Haruna                Bản đồ · ID 155",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 156,
+    "name": "Phòng chờ Ookaza                Bản đồ · ID 156",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 157,
+    "name": "Tam Nhân Quan 1                Bản đồ · ID 157",
+    "neighbors": [
+      158,
+      159
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 199,
+        "name": "Lão Tam",
+        "level": 99,
+        "isBoss": true,
+        "x": 900,
+        "y": 240,
+        "count": 1
+      },
+      {
+        "id": 194,
+        "name": "Địa linh ngư",
+        "level": 99,
+        "isBoss": false,
+        "x": 180,
+        "y": 264,
+        "count": 25
+      },
+      {
+        "id": 195,
+        "name": "Trùng phấn",
+        "level": 99,
+        "isBoss": false,
+        "x": 732,
+        "y": 240,
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Tam Nhân Quan 2                Bản đồ · ID 158",
+    "neighbors": [
+      157,
+      159
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 200,
+        "name": "Lão Nhị",
+        "level": 99,
+        "isBoss": true,
+        "x": 948,
+        "y": 432,
+        "count": 1
+      },
+      {
+        "id": 171,
+        "name": "Hỏa nha",
+        "level": 99,
+        "isBoss": false,
+        "x": 756,
+        "y": 360,
+        "count": 16
+      },
+      {
+        "id": 193,
+        "name": "Độc nhãn quái",
+        "level": 99,
+        "isBoss": false,
+        "x": 228,
+        "y": 432,
+        "count": 20
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Tam Nhân Quan 3                Bản đồ · ID 159",
+    "neighbors": [
+      157,
+      158
+    ],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 198,
+        "name": "Lão Đại",
+        "level": 99,
+        "isBoss": true,
+        "x": 588,
+        "y": 600,
+        "count": 1
+      },
+      {
+        "id": 179,
+        "name": "Kẻ săn tử thần",
+        "level": 99,
+        "isBoss": false,
+        "x": 156,
+        "y": 552,
+        "count": 29
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Lôi đài                Bản đồ · ID 160",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 161,
+    "name": "Đấu trường                Bản đồ · ID 161",
+    "neighbors": [],
+    "npcs": [
+      {
+        "id": 0,
+        "name": "Kanata",
+        "x": 394,
+        "y": 384
+      }
+    ],
+    "mobs": []
+  },
+  {
+    "id": 162,
+    "name": "Làng Shiiba                Bản đồ · ID 162",
+    "neighbors": [
+      163,
+      164,
+      165
+    ],
+    "npcs": [
+      {
+        "id": 40,
+        "name": "Deidara",
+        "x": 797,
+        "y": 350
+      },
+      {
+        "id": 26,
+        "name": "Goosho",
+        "x": 489,
+        "y": 384
+      },
+      {
+        "id": 5,
+        "name": "Kamakura",
+        "x": 998,
+        "y": 408
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 696,
+        "y": 384
+      },
+      {
+        "id": 3,
+        "name": "Kiriko",
+        "x": 665,
+        "y": 216
+      },
+      {
+        "id": 4,
+        "name": "Tabemono",
+        "x": 534,
+        "y": 264
+      }
+    ],
+    "mobs": [
+      {
+        "id": 0,
+        "name": "Bù nhìn",
+        "level": 1,
+        "isBoss": false,
+        "x": 250,
+        "y": 384,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Hang Kiso                Bản đồ · ID 163",
+    "neighbors": [
+      162
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 80,
+        "y": 120
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1082,
+        "y": 408
+      }
+    ],
+    "mobs": [
+      {
+        "id": 108,
+        "name": "Thạch giác",
+        "level": 130,
+        "isBoss": false,
+        "x": 1075,
+        "y": 624,
+        "count": 40
+      },
+      {
+        "id": 109,
+        "name": "Bọ cánh cứng",
+        "level": 130,
+        "isBoss": false,
+        "x": 1035,
+        "y": 584,
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Đảo Bay Nokki                Bản đồ · ID 164",
+    "neighbors": [
+      162
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 810,
+        "y": 504
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 528,
+        "y": 72
+      }
+    ],
+    "mobs": [
+      {
+        "id": 75,
+        "name": "Bạo ngư",
+        "level": 130,
+        "isBoss": false,
+        "x": 99,
+        "y": 576,
+        "count": 18
+      },
+      {
+        "id": 81,
+        "name": "Lam thảo",
+        "level": 130,
+        "isBoss": false,
+        "x": 488,
+        "y": 480,
+        "count": 8
+      },
+      {
+        "id": 91,
+        "name": "Hắc bạch giả",
+        "level": 130,
+        "isBoss": false,
+        "x": 1002,
+        "y": 432,
+        "count": 20
+      },
+      {
+        "id": 93,
+        "name": "Nhím gai",
+        "level": 130,
+        "isBoss": false,
+        "x": 302,
+        "y": 288,
+        "count": 8
+      },
+      {
+        "id": 94,
+        "name": "Nhện tinh",
+        "level": 130,
+        "isBoss": false,
+        "x": 818,
+        "y": 216,
+        "count": 5
+      },
+      {
+        "id": 95,
+        "name": "Tử điệp",
+        "level": 130,
+        "isBoss": false,
+        "x": 1101,
+        "y": 200,
+        "count": 2
+      },
+      {
+        "id": 96,
+        "name": "Ong tử sĩ",
+        "level": 130,
+        "isBoss": false,
+        "x": 961,
+        "y": 128,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Đền Hashi                Bản đồ · ID 165",
+    "neighbors": [
+      162
+    ],
+    "npcs": [
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 174,
+        "y": 384
+      },
+      {
+        "id": 13,
+        "name": "Khu vực",
+        "x": 1090,
+        "y": 384
+      }
+    ],
+    "mobs": [
+      {
+        "id": 79,
+        "name": "Mặt nạ sắt",
+        "level": 130,
+        "isBoss": false,
+        "x": 394,
+        "y": 288,
+        "count": 9
+      },
+      {
+        "id": 106,
+        "name": "Ong cánh trắng",
+        "level": 130,
+        "isBoss": false,
+        "x": 164,
+        "y": 128,
+        "count": 11
+      },
+      {
+        "id": 107,
+        "name": "Chuột ú",
+        "level": 130,
+        "isBoss": false,
+        "x": 668,
+        "y": 216,
+        "count": 16
+      },
+      {
+        "id": 110,
+        "name": "Ốc sên gai",
+        "level": 130,
+        "isBoss": false,
+        "x": 251,
+        "y": 432,
+        "count": 24
+      },
+      {
+        "id": 112,
+        "name": "Mực ống đỏ",
+        "level": 130,
+        "isBoss": false,
+        "x": 1370,
+        "y": 432,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Đền Kaiza                Bản đồ · ID 166",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 223,
+        "name": "Tử Hạ Ma Thần",
+        "level": 150,
+        "isBoss": true,
+        "x": 585,
+        "y": 2100,
+        "count": 2
+      },
+      {
+        "id": 72,
+        "name": "Lửa ma",
+        "level": 100,
+        "isBoss": false,
+        "x": 386,
+        "y": 408,
+        "count": 35
+      },
+      {
+        "id": 73,
+        "name": "Tử thần",
+        "level": 100,
+        "isBoss": false,
+        "x": 437,
+        "y": 632,
+        "count": 16
+      },
+      {
+        "id": 74,
+        "name": "Dơi đầu lâu",
+        "level": 100,
+        "isBoss": false,
+        "x": 325,
+        "y": 464,
+        "count": 42
+      },
+      {
+        "id": 76,
+        "name": "Quỷ mộc",
+        "level": 100,
+        "isBoss": false,
+        "x": 635,
+        "y": 264,
+        "count": 48
+      },
+      {
+        "id": 77,
+        "name": "Ong tà ác",
+        "level": 100,
+        "isBoss": false,
+        "x": 997,
+        "y": 80,
+        "count": 10
+      },
+      {
+        "id": 78,
+        "name": "Vẹt đỏ",
+        "level": 100,
+        "isBoss": false,
+        "x": 169,
+        "y": 584,
+        "count": 15
+      },
+      {
+        "id": 80,
+        "name": "Dù lêu lêu",
+        "level": 100,
+        "isBoss": false,
+        "x": 1123,
+        "y": 168,
+        "count": 22
+      },
+      {
+        "id": 75,
+        "name": "Bạo ngư",
+        "level": 130,
+        "isBoss": false,
+        "x": 924,
+        "y": 528,
+        "count": 14
+      },
+      {
+        "id": 79,
+        "name": "Mặt nạ sắt",
+        "level": 130,
+        "isBoss": false,
+        "x": 403,
+        "y": 744,
+        "count": 49
+      },
+      {
+        "id": 81,
+        "name": "Lam thảo",
+        "level": 130,
+        "isBoss": false,
+        "x": 77,
+        "y": 2256,
+        "count": 20
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Nghĩa Địa Quan                Bản đồ · ID 167",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": [
+      {
+        "id": 223,
+        "name": "Tử Hạ Ma Thần",
+        "level": 150,
+        "isBoss": true,
+        "x": 585,
+        "y": 2100,
+        "count": 1
+      },
+      {
+        "id": 72,
+        "name": "Lửa ma",
+        "level": 100,
+        "isBoss": false,
+        "x": 145,
+        "y": 504,
+        "count": 27
+      },
+      {
+        "id": 73,
+        "name": "Tử thần",
+        "level": 100,
+        "isBoss": false,
+        "x": 437,
+        "y": 632,
+        "count": 16
+      },
+      {
+        "id": 74,
+        "name": "Dơi đầu lâu",
+        "level": 100,
+        "isBoss": false,
+        "x": 325,
+        "y": 464,
+        "count": 38
+      },
+      {
+        "id": 76,
+        "name": "Quỷ mộc",
+        "level": 100,
+        "isBoss": false,
+        "x": 635,
+        "y": 264,
+        "count": 46
+      },
+      {
+        "id": 77,
+        "name": "Ong tà ác",
+        "level": 100,
+        "isBoss": false,
+        "x": 997,
+        "y": 80,
+        "count": 7
+      },
+      {
+        "id": 78,
+        "name": "Vẹt đỏ",
+        "level": 100,
+        "isBoss": false,
+        "x": 169,
+        "y": 584,
+        "count": 14
+      },
+      {
+        "id": 80,
+        "name": "Dù lêu lêu",
+        "level": 100,
+        "isBoss": false,
+        "x": 1123,
+        "y": 168,
+        "count": 22
+      },
+      {
+        "id": 75,
+        "name": "Bạo ngư",
+        "level": 130,
+        "isBoss": false,
+        "x": 924,
+        "y": 528,
+        "count": 14
+      },
+      {
+        "id": 79,
+        "name": "Mặt nạ sắt",
+        "level": 130,
+        "isBoss": false,
+        "x": 644,
+        "y": 792,
+        "count": 45
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Thánh Địa Fujuka                Bản đồ · ID 168",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 169,
+    "name": "Hang Karasumori 92                Bản đồ · ID 169",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 170,
+    "name": "Hang Karasumori 93                Bản đồ · ID 170",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 171,
+    "name": "Hang Karasumori 94                Bản đồ · ID 171",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 172,
+    "name": "Hang Karasumori 95                Bản đồ · ID 172",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 173,
+    "name": "Hang Karasumori 96                Bản đồ · ID 173",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 174,
+    "name": "Hang Karasumori 97                Bản đồ · ID 174",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 175,
+    "name": "Hang Karasumori 91                Bản đồ · ID 175",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  },
+  {
+    "id": 176,
+    "name": "Hang Nymoz                Bản đồ · ID 176",
+    "neighbors": [],
+    "npcs": [],
+    "mobs": []
+  }
+]

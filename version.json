@@ -1,0 +1,7 @@
+{
+  "custom_tool_version": "1.0.0",
+  "custom_tool_url": "https://raw.githubusercontent.com/basil204/nso-tools-releases/main/NSO_Tool_Lite/CustomTool.exe",
+  "proxy_tool_version": "1.0.0",
+  "proxy_tool_url": "https://raw.githubusercontent.com/basil204/nso-tools-releases/main/ProxyTool/ProxyTool.exe",
+  "changelog": "NSO CustomTool (Auto Up Xu, Auto HP/Ban rac, Don Kho) & ProxyTool (Tao Proxy, Doi IP, Bat/Tat) + Auto Update"
+}

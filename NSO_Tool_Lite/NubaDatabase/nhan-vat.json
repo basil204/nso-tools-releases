@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "slug": "ninja-kiem-1",
+    "name": "Ninja kiếm Nhân vật · Class 1",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-kiem-1/",
+    "badges": [
+      "Class 1",
+      "Kiếm",
+      "Vũ khí",
+      "Kiếm",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 2,
+          "name": "Chiêu Amagedon",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 9,
+          "name": "Chiêu Choukouhirenzo",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 79,
+          "name": "Chiêu Enko Bakusatsu",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 7,
+          "name": "Chiêu Hihebun",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 1,
+          "name": "Chiêu Hiyoko",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 73,
+          "name": "Chiêu Ikkakujuu",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 3,
+          "name": "Chiêu Jizokuzan",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 4,
+          "name": "Chiêu Kakyuu",
+          "info": "3 · Max Lv.7"
+        },
+        {
+          "id": 61,
+          "name": "Chiêu Maajizangeki",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 55,
+          "name": "Chiêu Pawaraikou",
+          "info": "Max Lv.16"
+        },
+        {
+          "id": 6,
+          "name": "Chiêu Raikou",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 8,
+          "name": "Chiêu Shuurai",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 5,
+          "name": "Chiêu X Zangeki",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 91,
+          "name": "Hào long hỏa thuật",
+          "info": "1 · Max Lv.6"
+        },
+        {
+          "id": 85,
+          "name": "Kiếm Thuật",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 67,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "slug": "ninja-phi-tieu-2",
+    "name": "Ninja phi tiêu Nhân vật · Class 2",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-phi-tieu-2/",
+    "badges": [
+      "Class 2",
+      "Phi tiêu",
+      "Vũ khí",
+      "Phi tiêu",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 62,
+          "name": "Chiêu Baaningufukiya",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 14,
+          "name": "Chiêu Bikoushuriken",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 18,
+          "name": "Chiêu Choukou shuriken",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 78,
+          "name": "Chiêu Hibashiri",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 17,
+          "name": "Chiêu Hijoukai",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 16,
+          "name": "Chiêu Hinotama",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 15,
+          "name": "Chiêu Hoshitama",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 11,
+          "name": "Chiêu Itotama",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 12,
+          "name": "Chiêu Kasoushuriken",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 10,
+          "name": "Chiêu Otama",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 13,
+          "name": "Chiêu Taiyoutama",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 56,
+          "name": "Chiêu Totogai",
+          "info": "Max Lv.16"
+        },
+        {
+          "id": 83,
+          "name": "Chiêu Tsumabeni",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 68,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        },
+        {
+          "id": 92,
+          "name": "Phượng tiên hoa trảo hồng",
+          "info": "1 · Max Lv.6"
+        },
+        {
+          "id": 86,
+          "name": "Tiêu Thuật",
+          "info": "1 · Max Lv.13"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "ninja-kunai-3",
+    "name": "Ninja kunai Nhân vật · Class 3",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-kunai-3/",
+    "badges": [
+      "Class 3",
+      "Kunai",
+      "Vũ khí",
+      "Kunai",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 87,
+          "name": "Băng Thuật",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 20,
+          "name": "Chiêu Akaiame",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 22,
+          "name": "Chiêu Aoiame",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 27,
+          "name": "Chiêu Choukoukogo",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 63,
+          "name": "Chiêu Furiizukatto",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 24,
+          "name": "Chiêu Hibikou",
+          "info": "1 · Max Lv.7"
+        },
+        {
+          "id": 26,
+          "name": "Chiêu Jotente",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 57,
+          "name": "Chiêu Kitsukemaguma",
+          "info": "Max Lv.16"
+        },
+        {
+          "id": 25,
+          "name": "Chiêu Kogoeru",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 21,
+          "name": "Chiêu Mizuibatan",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 75,
+          "name": "Chiêu Saihyoken",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 81,
+          "name": "Chiêu Shabondama",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 23,
+          "name": "Chiêu Uzubatan",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 19,
+          "name": "Chiêu Yokobatan",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 69,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        },
+        {
+          "id": 93,
+          "name": "Phá long mãnh hổ",
+          "info": "1 · Max Lv.6"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "ninja-cung-4",
+    "name": "Ninja cung Nhân vật · Class 4",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-cung-4/",
+    "badges": [
+      "Class 4",
+      "Cung",
+      "Vũ khí",
+      "Cung",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 76,
+          "name": "Chiêu Aisu Meiku",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 36,
+          "name": "Chiêu Chousoukinkinsa",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 64,
+          "name": "Chiêu Furoozunkyuusen",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 33,
+          "name": "Chiêu Joutenhitomi",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 30,
+          "name": "Chiêu Kinkinsa",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 82,
+          "name": "Chiêu Kogoraseru",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 34,
+          "name": "Chiêu Kogosa",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 35,
+          "name": "Chiêu Kyshouma",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 32,
+          "name": "Chiêu Nikinkinsa",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 31,
+          "name": "Chiêu Sogekihei",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 58,
+          "name": "Chiêu Totaaigo",
+          "info": "2 · Max Lv.16"
+        },
+        {
+          "id": 28,
+          "name": "Chiêu Uzusa",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 29,
+          "name": "Chiêu Washihitomi",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 70,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        },
+        {
+          "id": 94,
+          "name": "Song long bạo tuyết",
+          "info": "1 · Max Lv.6"
+        },
+        {
+          "id": 88,
+          "name": "Tiễn Thuật",
+          "info": "1 · Max Lv.13"
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "ninja-dao-5",
+    "name": "Ninja đao Nhân vật · Class 5",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-dao-5/",
+    "badges": [
+      "Class 5",
+      "Đao",
+      "Vũ khí",
+      "Đao",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 42,
+          "name": "Chiêu Aisubaagu",
+          "info": "1 · Max Lv.7"
+        },
+        {
+          "id": 65,
+          "name": "Chiêu Baasutosutoomu",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 41,
+          "name": "Chiêu Chousouto",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 37,
+          "name": "Chiêu Enchokuto",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 43,
+          "name": "Chiêu Hayateto",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 59,
+          "name": "Chiêu Ikennotto",
+          "info": "Max Lv.16"
+        },
+        {
+          "id": 74,
+          "name": "Chiêu Kaminari",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 38,
+          "name": "Chiêu Konoitoame",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 40,
+          "name": "Chiêu Magumandari",
+          "info": "3 · Max Lv.7"
+        },
+        {
+          "id": 39,
+          "name": "Chiêu Maroyakato",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 80,
+          "name": "Chiêu Raijin",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 45,
+          "name": "Chiêu Raikouto",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 44,
+          "name": "Chiêu Zenpanteki",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 89,
+          "name": "Đao Thuật",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 95,
+          "name": "Lôi thú truy nha",
+          "info": "1 · Max Lv.6"
+        },
+        {
+          "id": 71,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "slug": "ninja-quat-6",
+    "name": "Ninja quạt Nhân vật · Class 6",
+    "url": "https://nubagame.com/thu-vien-nso/nhan-vat/ninja-quat-6/",
+    "badges": [
+      "Class 6",
+      "Quạt",
+      "Vũ khí",
+      "Quạt",
+      "Kỹ năng",
+      "16"
+    ],
+    "description": [],
+    "tables": [],
+    "related": {
+      "ky-nang": [
+        {
+          "id": 50,
+          "name": "Chiêu Bakkuuchiha",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 52,
+          "name": "Chiêu Bousouhayate",
+          "info": "2 · Max Lv.13"
+        },
+        {
+          "id": 51,
+          "name": "Chiêu Hayatemi",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 84,
+          "name": "Chiêu Kamikaze",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 77,
+          "name": "Chiêu Kokaze",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 66,
+          "name": "Chiêu Kougekitenrai",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 49,
+          "name": "Chiêu Kusenmono",
+          "info": "4 · Max Lv.7"
+        },
+        {
+          "id": 60,
+          "name": "Chiêu Ooenjo",
+          "info": "Max Lv.16"
+        },
+        {
+          "id": 48,
+          "name": "Chiêu Oouchia",
+          "info": "Max Lv.13"
+        },
+        {
+          "id": 46,
+          "name": "Chiêu Ouchia",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 47,
+          "name": "Chiêu Suishou",
+          "info": "2 · Max Lv.7"
+        },
+        {
+          "id": 54,
+          "name": "Chiêu Tatsumaki",
+          "info": "1 · Max Lv.13"
+        },
+        {
+          "id": 53,
+          "name": "Chiêu Toruneedo",
+          "info": "Max Lv.7"
+        },
+        {
+          "id": 96,
+          "name": "Khí lưu loạn vũ",
+          "info": "1 · Max Lv.6"
+        },
+        {
+          "id": 72,
+          "name": "Nhẫn thuật Kage Bunshin",
+          "info": "2 · Max Lv.11"
+        },
+        {
+          "id": 90,
+          "name": "Phiến Thuật",
+          "info": "1 · Max Lv.19"
+        }
+      ]
+    }
+  }
+]
